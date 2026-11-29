@@ -1,34 +1,11 @@
 {
-  "generatedAt": "2026-11-28T16:39:17.6166359Z",
+  "generatedAt": "2026-11-29T16:45:25.5748921Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 2,
-  "nouvelles": 2,
+  "total": 0,
+  "nouvelles": 0,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 15,
-  "offres": [
-    {
-      "id": "4494243542",
-      "intitule": "STAGIAIRE PUIS ALTERNANT ACTUARIAT VIE F/H",
-      "entreprise": "Assurance Vallée - Cluster Assurance AuRA",
-      "lieu": "Lyon",
-      "datePubliee": "2026-11-28",
-      "duree24": false,
-      "matchFinance": "actuar",
-      "url": "https://www.linkedin.com/jobs/view/4494243542",
-      "nouvelle": true
-    },
-    {
-      "id": "4495351506",
-      "intitule": "Assistant comptable en Alternance F/H - ARAGOR EYGLIERS",
-      "entreprise": "ARAGOR EYGLIERS",
-      "lieu": "Eygliers",
-      "datePubliee": "2026-11-27",
-      "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4495351506",
-      "nouvelle": true
-    }
-  ]
+  "reposteesEcartees": 0,
+  "offres": []
 }
