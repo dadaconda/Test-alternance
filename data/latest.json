@@ -1,11 +1,45 @@
 {
-  "generatedAt": "2026-11-29T16:45:25.5748921Z",
+  "generatedAt": "2026-11-30T20:52:17.1134416Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 3,
+  "nouvelles": 3,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 0,
-  "offres": []
+  "reposteesEcartees": 2,
+  "offres": [
+    {
+      "id": "4496342670",
+      "intitule": "Assistant.e Comptabilité Fournisseurs (H/F) - Alternance - La Plaine Saint-Denis (93)",
+      "entreprise": "DHL Supply Chain",
+      "lieu": "La Plaine Saint Denis",
+      "datePubliee": "2026-11-30",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4496342670",
+      "nouvelle": true
+    },
+    {
+      "id": "4495933355",
+      "intitule": "Financial Risk Intern/Apprentice",
+      "entreprise": "Qonto",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
+      "duree24": false,
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4495933355",
+      "nouvelle": true
+    },
+    {
+      "id": "4494561355",
+      "intitule": "Alternance – Assistant(e) comptable (H/F)",
+      "entreprise": "H3 Campus",
+      "lieu": "Nice",
+      "datePubliee": "2026-11-30",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4494561355",
+      "nouvelle": true
+    }
+  ]
 }
