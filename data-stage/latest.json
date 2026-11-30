@@ -1,41 +1,181 @@
 {
-  "generatedAt": "2026-11-29T16:53:21.9888917Z",
+  "generatedAt": "2026-11-30T21:13:36.4924129Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 3,
-  "nouvelles": 3,
+  "total": 17,
+  "nouvelles": 17,
   "filtreRepostes": true,
-  "reposteesEcartees": 13,
+  "reposteesEcartees": 21,
   "offres": [
     {
-      "id": "4477384753",
-      "intitule": "Ingénieur Conformité Technique - Génie Civil - EPR2 – Stage TFE (F/H)",
-      "entreprise": "Eiffage Génie Civil",
-      "lieu": "Vélizy-Villacoublay",
-      "datePubliee": "2026-11-29",
-      "matchFinance": "conformite",
-      "url": "https://www.linkedin.com/jobs/view/4477384753",
-      "nouvelle": true
-    },
-    {
-      "id": "4434319846",
-      "intitule": "Stage H/F - Assistant Juridique en Asset Management – Juillet 2027",
-      "entreprise": "Lazard",
+      "id": "4496515090",
+      "intitule": "Stage - Real Estate Structured Finance (f/m/d)",
+      "entreprise": "HSBC",
       "lieu": "Paris",
-      "datePubliee": "2026-11-29",
-      "matchFinance": "asset management",
-      "url": "https://www.linkedin.com/jobs/view/4434319846",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4496515090",
       "nouvelle": true
     },
     {
-      "id": "4495387549",
-      "intitule": "Stage - Analyste Financements H/F",
-      "entreprise": "Praemia REIM",
-      "lieu": "Clichy",
-      "datePubliee": "2026-11-28",
+      "id": "4494529660",
+      "intitule": "Stage Consultant Contrôle et Conformité H/F",
+      "entreprise": "Protiviti France",
+      "lieu": "Ville de Paris",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "conformite",
+      "url": "https://www.linkedin.com/jobs/view/4494529660",
+      "nouvelle": true
+    },
+    {
+      "id": "4494540145",
+      "intitule": "Team Member junior – Contrôle de gestion – Stage F/H",
+      "entreprise": "Eiffage",
+      "lieu": "Vélizy-Villacoublay",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "controle de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4494540145",
+      "nouvelle": true
+    },
+    {
+      "id": "4494530657",
+      "intitule": "Stage - 6 mois - Analyste Financier Épargne Salariale et Retraite F/H",
+      "entreprise": "Natixis Interépargne",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
       "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4495387549",
+      "url": "https://www.linkedin.com/jobs/view/4494530657",
+      "nouvelle": true
+    },
+    {
+      "id": "4495948093",
+      "intitule": "Stage - Portefeuille projet et Gestion des Risques Industriel",
+      "entreprise": "LFB",
+      "lieu": "Arras",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "gestion des risques",
+      "url": "https://www.linkedin.com/jobs/view/4495948093",
+      "nouvelle": true
+    },
+    {
+      "id": "4496503297",
+      "intitule": "INTERNSHIP - Packaging Compliance Intern - March/April 2027 - (H/F)",
+      "entreprise": "Danone",
+      "lieu": "Gif-sur-Yvette",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "compliance",
+      "url": "https://www.linkedin.com/jobs/view/4496503297",
+      "nouvelle": true
+    },
+    {
+      "id": "4496321973",
+      "intitule": "Stagiaire Bras Droit CEO – Opérations & Finance",
+      "entreprise": "OTEO Care",
+      "lieu": "Annecy",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4496321973",
+      "nouvelle": true
+    },
+    {
+      "id": "4496399732",
+      "intitule": "Internship - ESG - Capital Markets Strategies (H/F) - March 2027",
+      "entreprise": "Tikehau Capital",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "esg",
+      "url": "https://www.linkedin.com/jobs/view/4496399732",
+      "nouvelle": true
+    },
+    {
+      "id": "4496203218",
+      "intitule": "Stage - Finance & Administration",
+      "entreprise": "Dronisos - Drone Light Shows",
+      "lieu": "Bègles",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4496203218",
+      "nouvelle": true
+    },
+    {
+      "id": "4496352455",
+      "intitule": "Analyste M&A - F/H - Stage - Juillet 2027",
+      "entreprise": "FDJ UNITED",
+      "lieu": "Boulogne-Billancourt",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "m&a",
+      "url": "https://www.linkedin.com/jobs/view/4496352455",
+      "nouvelle": true
+    },
+    {
+      "id": "4494525879",
+      "intitule": "Team Member junior – Finance, comptabilité et trésorerie – Stage F/H",
+      "entreprise": "Eiffage",
+      "lieu": "Vélizy-Villacoublay",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4494525879",
+      "nouvelle": true
+    },
+    {
+      "id": "4494547987",
+      "intitule": "Analyste Financement de Projet (H/F) - Stage",
+      "entreprise": "Amarenco",
+      "lieu": "Lyon",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4494547987",
+      "nouvelle": true
+    },
+    {
+      "id": "4495923537",
+      "intitule": "Stage Juriste droit des affaires et conformité F/H",
+      "entreprise": "Waga Energy",
+      "lieu": "Eybens",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "conformite",
+      "url": "https://www.linkedin.com/jobs/view/4495923537",
+      "nouvelle": true
+    },
+    {
+      "id": "4496383124",
+      "intitule": "Stage - Contrôle de Gestion Corporate H/F",
+      "entreprise": "Air Liquide",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "controle de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4496383124",
+      "nouvelle": true
+    },
+    {
+      "id": "4495926507",
+      "intitule": "Stage Business Analyst Private Equity · Fintech SaaS (H/F) · Juillet 2027",
+      "entreprise": "Able",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "private equity",
+      "url": "https://www.linkedin.com/jobs/view/4495926507",
+      "nouvelle": true
+    },
+    {
+      "id": "4496318494",
+      "intitule": "Stage - Analyste M&A (F/H)",
+      "entreprise": "WeMatchPartners",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "m&a",
+      "url": "https://www.linkedin.com/jobs/view/4496318494",
+      "nouvelle": true
+    },
+    {
+      "id": "4496343505",
+      "intitule": "FP&A Analyst Intern (N/F/H)",
+      "entreprise": "leboncoin",
+      "lieu": "Paris",
+      "datePubliee": "2026-11-30",
+      "matchFinance": "fp&a",
+      "url": "https://www.linkedin.com/jobs/view/4496343505",
       "nouvelle": true
     }
   ]
