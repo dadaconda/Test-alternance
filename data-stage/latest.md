@@ -1,94 +1,89 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-11-30 21:13 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-02 05:40 UTC_
 
-**17 offre(s)**, dont **17 nouvelle(s)** depuis le dernier passage.
-_21 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**16 offre(s)**, dont **16 nouvelle(s)** depuis le dernier passage.
+_26 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Stage - Real Estate Structured Finance (f/m/d)
-- HSBC - Paris - publiee 2026-11-30
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4496515090
+### BALENCIAGA - Stagiaire Controlling & Consolidation Analyst - Mars 2027 - H/F
+- BALENCIAGA - Paris - publiee 2026-12-01
+- mot-cle : consolidation
+- https://www.linkedin.com/jobs/view/4496779286
 
-### Stage Consultant Contrôle et Conformité H/F
-- Protiviti France - Ville de Paris - publiee 2026-11-30
-- mot-cle : conformite
-- https://www.linkedin.com/jobs/view/4494529660
-
-### Team Member junior – Contrôle de gestion – Stage F/H
-- Eiffage - Vélizy-Villacoublay - publiee 2026-11-30
+### Stage Contrôle de Gestion Transport International Pièces de Rechange Bac+4/+5 (H/F)
+- Volvo Group - Lyon - publiee 2026-12-01
 - mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4494540145
+- https://www.linkedin.com/jobs/view/4497010837
 
-### Stage - 6 mois - Analyste Financier Épargne Salariale et Retraite F/H
-- Natixis Interépargne - Paris - publiee 2026-11-30
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4494530657
+### September 2027 - Investment Banking intern - Real Estate team - Paris
+- Lazard - France - publiee 2026-12-01
+- mot-cle : investment banking
+- https://www.linkedin.com/jobs/view/4496285642
 
-### Stage - Portefeuille projet et Gestion des Risques Industriel
-- LFB - Arras - publiee 2026-11-30
-- mot-cle : gestion des risques
-- https://www.linkedin.com/jobs/view/4495948093
+### Client Portfolio Manager Alternative Intern F/M
+- Candriam - Paris - publiee 2026-12-01
+- mot-cle : portfolio
+- https://www.linkedin.com/jobs/view/4489463235
 
-### INTERNSHIP - Packaging Compliance Intern - March/April 2027 - (H/F)
-- Danone - Gif-sur-Yvette - publiee 2026-11-30
-- mot-cle : compliance
-- https://www.linkedin.com/jobs/view/4496503297
+### Stagiaire QHSE - Structuration des Processus et Contrôles F/H
+- MAIF - Niort - publiee 2026-12-01
+- mot-cle : structuration
+- https://www.linkedin.com/jobs/view/4497050219
 
-### Stagiaire Bras Droit CEO – Opérations & Finance
-- OTEO Care - Annecy - publiee 2026-11-30
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4496321973
+### Contrôleur de Gestion Stage - H/F
+- Le Figaro - Paris - publiee 2026-12-01
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4496287137
 
-### Internship - ESG - Capital Markets Strategies (H/F) - March 2027
-- Tikehau Capital - Paris - publiee 2026-11-30
-- mot-cle : esg
-- https://www.linkedin.com/jobs/view/4496399732
-
-### Stage - Finance & Administration
-- Dronisos - Drone Light Shows - Bègles - publiee 2026-11-30
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4496203218
-
-### Analyste M&A - F/H - Stage - Juillet 2027
-- FDJ UNITED - Boulogne-Billancourt - publiee 2026-11-30
-- mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4496352455
-
-### Team Member junior – Finance, comptabilité et trésorerie – Stage F/H
-- Eiffage - Vélizy-Villacoublay - publiee 2026-11-30
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4494525879
-
-### Analyste Financement de Projet (H/F) - Stage
-- Amarenco - Lyon - publiee 2026-11-30
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4494547987
-
-### Stage Juriste droit des affaires et conformité F/H
-- Waga Energy - Eybens - publiee 2026-11-30
-- mot-cle : conformite
-- https://www.linkedin.com/jobs/view/4495923537
-
-### Stage - Contrôle de Gestion Corporate H/F
-- Air Liquide - Paris - publiee 2026-11-30
+### STAGES - Contrôle de gestion F/H | Juillet 2027
+- Reckitt - Massy - publiee 2026-12-01
 - mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4496383124
+- https://www.linkedin.com/jobs/view/4496786188
 
-### Stage Business Analyst Private Equity · Fintech SaaS (H/F) · Juillet 2027
-- Able - Paris - publiee 2026-11-30
-- mot-cle : private equity
-- https://www.linkedin.com/jobs/view/4495926507
+### Stage Finance (H/F/NB) – 6 mois, à compter de Février 2027
+- MAMA SHELTER - Lyon - publiee 2026-12-01
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4494874976
 
-### Stage - Analyste M&A (F/H)
-- WeMatchPartners - Paris - publiee 2026-11-30
+### Stagiaire Middle Office Commodity Trading Ethanol- F/H
+- TEREOS - Moussy-le-Vieux - publiee 2026-12-01
+- mot-cle : middle office
+- https://www.linkedin.com/jobs/view/4496648028
+
+### Stagiaire Comptabilité Finance
+- Arcwide - Paris - publiee 2026-12-01
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4496677211
+
+### STAGE - Analyste Financier - Project Finance Advisory H/F
+- GREENSOLVER - Paris - publiee 2026-12-01
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4496658721
+
+### Stage Analyste M&A et due diligence F/H
+- Eiffage Énergie Systèmes - Vélizy-Villacoublay - publiee 2026-12-01
 - mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4496318494
+- https://www.linkedin.com/jobs/view/4494886501
 
-### FP&A Analyst Intern (N/F/H)
-- leboncoin - Paris - publiee 2026-11-30
-- mot-cle : fp&a
-- https://www.linkedin.com/jobs/view/4496343505
+### Lagardère - Contrôleur de gestion - Stage - H/F
+- Lagardère - Levallois-Perret - publiee 2026-12-01
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4494855759
+
+### STAGE - ANALYSTE CONFORMITE LCB-FT F/H
+- Cdiscount - Bordeaux - publiee 2026-12-01
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4495103767
+
+### Stage assistant(e) de gestion administrative et financière (H/F)
+- TRESO2 - Paris - publiee 2026-12-01
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4496281610
+
+### BALENCIAGA - Corporate Financial Controller Intern - Février 2027 (F/H)
+- BALENCIAGA - Paris - publiee 2026-12-01
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4496798994
 
