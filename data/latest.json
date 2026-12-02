@@ -1,45 +1,34 @@
 {
-  "generatedAt": "2026-11-30T20:52:17.1134416Z",
+  "generatedAt": "2026-12-02T05:27:20.8354195Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 3,
-  "nouvelles": 3,
+  "total": 2,
+  "nouvelles": 1,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 2,
+  "reposteesEcartees": 7,
   "offres": [
     {
-      "id": "4496342670",
-      "intitule": "Assistant.e Comptabilité Fournisseurs (H/F) - Alternance - La Plaine Saint-Denis (93)",
-      "entreprise": "DHL Supply Chain",
-      "lieu": "La Plaine Saint Denis",
-      "datePubliee": "2026-11-30",
-      "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4496342670",
-      "nouvelle": true
-    },
-    {
-      "id": "4495933355",
-      "intitule": "Financial Risk Intern/Apprentice",
-      "entreprise": "Qonto",
-      "lieu": "Paris",
-      "datePubliee": "2026-11-30",
+      "id": "4497037739",
+      "intitule": "Finance Trainee/Apprentice/VIE",
+      "entreprise": "Valeo",
+      "lieu": "Bobigny",
+      "datePubliee": "2026-12-01",
       "duree24": false,
       "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4495933355",
+      "url": "https://www.linkedin.com/jobs/view/4497037739",
       "nouvelle": true
     },
     {
-      "id": "4494561355",
-      "intitule": "Alternance – Assistant(e) comptable (H/F)",
-      "entreprise": "H3 Campus",
-      "lieu": "Nice",
-      "datePubliee": "2026-11-30",
+      "id": "4447780775",
+      "intitule": "ALTERNANCE - COMPTABLE H/F",
+      "entreprise": "TotalEnergies",
+      "lieu": "Châlette-sur-Loing",
+      "datePubliee": "2026-12-01",
       "duree24": false,
       "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4494561355",
-      "nouvelle": true
+      "url": "https://www.linkedin.com/jobs/view/4447780775",
+      "nouvelle": false
     }
   ]
 }
