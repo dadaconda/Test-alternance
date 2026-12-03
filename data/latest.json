@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-02T05:27:20.8354195Z",
+  "generatedAt": "2026-12-03T09:52:27.9449703Z",
   "source": "linkedin",
   "fenetreHeures": 24,
   "total": 2,
-  "nouvelles": 1,
+  "nouvelles": 2,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 7,
+  "reposteesEcartees": 4,
   "offres": [
     {
-      "id": "4497037739",
-      "intitule": "Finance Trainee/Apprentice/VIE",
-      "entreprise": "Valeo",
-      "lieu": "Bobigny",
-      "datePubliee": "2026-12-01",
+      "id": "4496925893",
+      "intitule": "Apprenti Collaborateur Expertise Comptable 2027 (H/F)",
+      "entreprise": "Forvis Mazars en France",
+      "lieu": "Levallois-Perret",
+      "datePubliee": "2026-12-02",
       "duree24": false,
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4497037739",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4496925893",
       "nouvelle": true
     },
     {
-      "id": "4447780775",
-      "intitule": "ALTERNANCE - COMPTABLE H/F",
-      "entreprise": "TotalEnergies",
-      "lieu": "Châlette-sur-Loing",
-      "datePubliee": "2026-12-01",
+      "id": "4495404732",
+      "intitule": "Alternant - Gestion Projet Finances",
+      "entreprise": "OPmobility",
+      "lieu": "Levallois-Perret",
+      "datePubliee": "2026-12-02",
       "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4447780775",
-      "nouvelle": false
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4495404732",
+      "nouvelle": true
     }
   ]
 }
