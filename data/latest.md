@@ -1,34 +1,24 @@
 # Offres d'alternance - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-04 16:40 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-05 16:50 UTC_
 
-**5 offre(s)**, dont **5 nouvelle(s)** depuis le dernier passage.
-_2 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**3 offre(s)**, dont **3 nouvelle(s)** depuis le dernier passage.
+_3 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Comptable fournisseurs en alternance H/F
-- Devialet - Paris - publiee 2026-12-04
-- duree a verifier - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4497531344
-
-### Alternance Expertise Comptable - Le Havre - Septembre 2027 H/F
-- Forvis Mazars en France - Le Havre - publiee 2026-12-04
+### ALTERNANCE - Assistant Comptabilité Fournisseurs Vaudreuil (H/F)
+- Hermès - Le Vaudreuil - publiee 2026-12-04
 - 24 mois OK - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4497553089
+- https://www.linkedin.com/jobs/view/4497545642
 
-### Alternant Auditeur Financier - Rouen - Septembre 2027 H/F
-- Forvis Mazars en France - Rouen - publiee 2026-12-04
-- 24 mois OK - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4497539556
+### Assistant Banquier Privé F/H - Alternance
+- Palatine - Nice - publiee 2026-12-04
+- duree a verifier - mot-cle : banquier
+- https://www.linkedin.com/jobs/view/4498588446
 
-### Alternant Auditeur Financier - Le Havre - Septembre 2027 H/F
-- Forvis Mazars en France - Le Havre - publiee 2026-12-04
-- 24 mois OK - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4497549192
-
-### Alternance - Analyste FP&A - Contrôle de Gestion H/F
-- Sodexo - Guyancourt - publiee 2026-12-04
-- duree a verifier - mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4497546258
+### Alternant(e) Gouvernance, risques et conformité / Contrôle SSI - H/F
+- Compagnie des Alpes - Paris - publiee 2026-12-04
+- duree a verifier - mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4498810859
 

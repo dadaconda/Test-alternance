@@ -1,66 +1,44 @@
 {
-  "generatedAt": "2026-12-04T16:40:32.3887221Z",
+  "generatedAt": "2026-12-05T16:50:49.6414340Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 5,
-  "nouvelles": 5,
+  "total": 3,
+  "nouvelles": 3,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 2,
+  "reposteesEcartees": 3,
   "offres": [
     {
-      "id": "4497531344",
-      "intitule": "Comptable fournisseurs en alternance H/F",
-      "entreprise": "Devialet",
+      "id": "4497545642",
+      "intitule": "ALTERNANCE - Assistant Comptabilité Fournisseurs Vaudreuil (H/F)",
+      "entreprise": "Hermès",
+      "lieu": "Le Vaudreuil",
+      "datePubliee": "2026-12-04",
+      "duree24": true,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4497545642",
+      "nouvelle": true
+    },
+    {
+      "id": "4498588446",
+      "intitule": "Assistant Banquier Privé F/H - Alternance",
+      "entreprise": "Palatine",
+      "lieu": "Nice",
+      "datePubliee": "2026-12-04",
+      "duree24": false,
+      "matchFinance": "banquier",
+      "url": "https://www.linkedin.com/jobs/view/4498588446",
+      "nouvelle": true
+    },
+    {
+      "id": "4498810859",
+      "intitule": "Alternant(e) Gouvernance, risques et conformité / Contrôle SSI - H/F",
+      "entreprise": "Compagnie des Alpes",
       "lieu": "Paris",
       "datePubliee": "2026-12-04",
       "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4497531344",
-      "nouvelle": true
-    },
-    {
-      "id": "4497553089",
-      "intitule": "Alternance Expertise Comptable - Le Havre - Septembre 2027 H/F",
-      "entreprise": "Forvis Mazars en France",
-      "lieu": "Le Havre",
-      "datePubliee": "2026-12-04",
-      "duree24": true,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4497553089",
-      "nouvelle": true
-    },
-    {
-      "id": "4497539556",
-      "intitule": "Alternant Auditeur Financier - Rouen - Septembre 2027 H/F",
-      "entreprise": "Forvis Mazars en France",
-      "lieu": "Rouen",
-      "datePubliee": "2026-12-04",
-      "duree24": true,
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4497539556",
-      "nouvelle": true
-    },
-    {
-      "id": "4497549192",
-      "intitule": "Alternant Auditeur Financier - Le Havre - Septembre 2027 H/F",
-      "entreprise": "Forvis Mazars en France",
-      "lieu": "Le Havre",
-      "datePubliee": "2026-12-04",
-      "duree24": true,
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4497549192",
-      "nouvelle": true
-    },
-    {
-      "id": "4497546258",
-      "intitule": "Alternance - Analyste FP&A - Contrôle de Gestion H/F",
-      "entreprise": "Sodexo",
-      "lieu": "Guyancourt",
-      "datePubliee": "2026-12-04",
-      "duree24": false,
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4497546258",
+      "matchFinance": "conformite",
+      "url": "https://www.linkedin.com/jobs/view/4498810859",
       "nouvelle": true
     }
   ]
