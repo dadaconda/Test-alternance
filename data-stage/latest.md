@@ -1,119 +1,74 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-04 16:52 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-05 17:03 UTC_
 
-**22 offre(s)**, dont **22 nouvelle(s)** depuis le dernier passage.
-_35 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**13 offre(s)**, dont **13 nouvelle(s)** depuis le dernier passage.
+_27 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Stage - Financial Controller Industry (f/h/n)
-- OVHcloud - Croix - publiee 2026-12-04
+### Stagiaire Finance
+- CCR Commercial Refrigeration - Paris - publiee 2026-12-05
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4497515841
+- https://www.linkedin.com/jobs/view/4497591760
 
-### March 2027 Off-Cycle Internship - Investment Banking (M&A)
-- Trium & Co - Paris - publiee 2026-12-04
-- mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4498536904
+### Stage Consultant SAP Finance F/H
+- VISEO - Lyon - publiee 2026-12-05
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4490584850
 
-### Expert-Comptable Stagiaire ou Mémorialiste (H/F)
-- ŌDAS CONSEIL - Montreuil - publiee 2026-12-04
+### Comptable bancaire - Bac+4/5 - Stage
+- Mobilize Financial Services - Fontenay-sous-Bois - publiee 2026-12-05
 - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4498533001
+- https://www.linkedin.com/jobs/view/4489578972
 
-### Stage Contrôle de Gestion (H/F)
-- Axens - Rueil-Malmaison - publiee 2026-12-04
-- mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4496125557
+### July 2027 - M&A internship - LazardNext - Paris
+- Lazard - France - publiee 2026-12-05
+- mot-cle : m&a
+- https://www.linkedin.com/jobs/view/4472581425
 
-### Stage Contrôleur Financier International H/F
-- Pathé - Paris - publiee 2026-12-04
+### Stage - 6 mois - Assistant analyste risque de marché F/H
+- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-05
+- mot-cle : analyste risqu
+- https://www.linkedin.com/jobs/view/4498912108
+
+### INTERNSHIP - Internship Financial Information Systems - March 2027 - (H/F)
+- Danone - Paris - publiee 2026-12-04
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498506348
+- https://www.linkedin.com/jobs/view/4490119685
 
-### Group Risk Management Intern
-- CMA CGM - Marseille - publiee 2026-12-04
-- mot-cle : risk management
-- https://www.linkedin.com/jobs/view/4497529176
+### Stage - Finance & comptabilité - Trianon Palace - Versailles (F/H)
+- Waldorf Astoria Versailles - Trianon Palace - Versailles - publiee 2026-12-04
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4498592338
 
-### STAGE - Analyste Crédits H/F
-- LCL - La Beaume - publiee 2026-12-04
-- mot-cle : analyste credit
-- https://www.linkedin.com/jobs/view/4498557314
-
-### Stagiaire Gestion des Risques, Contrôle et Audit interne
-- SPIE Operations - Cergy - publiee 2026-12-04
-- mot-cle : gestion des risques
-- https://www.linkedin.com/jobs/view/4498542990
-
-### Analyste Financier - Stage
+### Analyste financier (H/F) - Stage
 - Deskeo - Paris - publiee 2026-12-04
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498548702
+- https://www.linkedin.com/jobs/view/4497579517
 
-### Stage - Analyste Investissement et Asset Management H/F
-- Praemia REIM - Clichy - publiee 2026-12-04
-- mot-cle : asset management
-- https://www.linkedin.com/jobs/view/4498555109
+### STAGE - comptable H/F
+- TotalEnergies - La Défense - publiee 2026-12-04
+- mot-cle : comptab
+- https://www.linkedin.com/jobs/view/4490756593
 
-### Stage Chef de Projet Conformité & Parcours Clients F/H
-- Oney - Croix - publiee 2026-12-04
-- mot-cle : conformite
-- https://www.linkedin.com/jobs/view/4497538028
+### Regulatory Affairs Internship - Promotion and Healthcare Compliance
+- Juvisé Pharmaceuticals - Villeurbanne - publiee 2026-12-04
+- mot-cle : compliance
+- https://www.linkedin.com/jobs/view/4482891866
 
-### Stage - 6 mois - Assistant Risk Manager F/H
-- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-04
-- mot-cle : risk manager
-- https://www.linkedin.com/jobs/view/4496117152
+### Risk management intern
+- Banque Nationale du Canada - Paris - publiee 2026-12-04
+- mot-cle : risk management
+- https://www.linkedin.com/jobs/view/4497557126
 
-### STAGE | Analyste VC & Communication Financière
-- AYOMI - Paris - publiee 2026-12-04
+### STAGE - Conseiller Gestion de Patrimoine H/F
+- Crédit Agricole d'Ille-et-Vilaine - Vitré - publiee 2026-12-04
+- mot-cle : gestion de patrimoine
+- https://www.linkedin.com/jobs/view/4498587009
+
+### Stagiaire - Corporate Finance Europe F/H
+- ENGIE - La Garenne-Colombes - publiee 2026-12-04
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498547134
-
-### Stage - Contrôle de gestion (H/F)
-- Livremploi - Paris - publiee 2026-12-04
-- mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4498297803
-
-### Stagiaire de fin d’études - Auditeur Financier - Septembre 2027 - F/H
-- PwC France - Montpellier - publiee 2026-12-04
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4490301945
-
-### Analyste Risques stage 6 mois (F/H)
-- Ofi Invest - Issy-les-Moulineaux - publiee 2026-12-04
-- mot-cle : analyste risqu
-- https://www.linkedin.com/jobs/view/4498520364
-
-### Stage Consultant M&A
-- ASA PARTNERS - Levallois-Perret - publiee 2026-12-04
-- mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4493615498
-
-### Stage 6 mois – Contrôle Interne & Processus Financiers Groupe (H/F)
-- Esker - Villeurbanne - publiee 2026-12-03
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4497309721
-
-### Stage - Finance - Process vie fond d'investissement (F/H)
-- Crédit Mutuel Asset Management - Paris - publiee 2026-12-03
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4497327124
-
-### Stage - 6 mois - Analyste Risque Marchés F/H
-- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-03
-- mot-cle : analyste risqu
-- https://www.linkedin.com/jobs/view/4495709830
-
-### Stagiaire - Data Scientist -Soft Retraining et recalibration de modèles machine learning actuariels F/H
-- AXA en France - Suresnes - publiee 2026-12-03
-- mot-cle : actuar
-- https://www.linkedin.com/jobs/view/4495720486
-
-### Stage de Fin d'Etudes / PFE - Contrôleur de Gestion & Performance Financière (H/F)H/F
-- FAYAT Group - Rungis - publiee 2026-12-03
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4495712699
+- https://www.linkedin.com/jobs/view/4498575891
 
