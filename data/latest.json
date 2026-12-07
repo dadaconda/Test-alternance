@@ -1,11 +1,45 @@
 {
-  "generatedAt": "2026-12-06T16:50:52.5074861Z",
+  "generatedAt": "2026-12-07T21:27:43.4688317Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 3,
+  "nouvelles": 3,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 1,
-  "offres": []
+  "reposteesEcartees": 0,
+  "offres": [
+    {
+      "id": "4496460535",
+      "intitule": "Alternant(e) comptable - Ford - Orléans - H/F",
+      "entreprise": "Groupe Amplitude",
+      "lieu": "Fleury-les-Aubrais",
+      "datePubliee": "2026-12-07",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4496460535",
+      "nouvelle": true
+    },
+    {
+      "id": "4498610128",
+      "intitule": "Assistant.e Comptabilité Auxiliaires - Alternance Janvier 2027",
+      "entreprise": "Groupe ETAM",
+      "lieu": "Clichy",
+      "datePubliee": "2026-12-07",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4498610128",
+      "nouvelle": true
+    },
+    {
+      "id": "4496479464",
+      "intitule": "Comptable général en Alternance",
+      "entreprise": "Cortille",
+      "lieu": "Toulouse et périphérie",
+      "datePubliee": "2026-12-07",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4496479464",
+      "nouvelle": true
+    }
+  ]
 }
