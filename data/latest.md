@@ -1,23 +1,29 @@
 # Offres d'alternance - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-07 21:27 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-08 20:03 UTC_
 
-**3 offre(s)**, dont **3 nouvelle(s)** depuis le dernier passage.
+**4 offre(s)**, dont **4 nouvelle(s)** depuis le dernier passage.
+_6 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Alternant(e) comptable - Ford - Orléans - H/F
-- Groupe Amplitude - Fleury-les-Aubrais - publiee 2026-12-07
-- duree a verifier - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4496460535
+### Contrôleur de Gestion - H/F - Alternance
+- Aubade Paris - Paris - publiee 2026-12-08
+- duree a verifier - mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4496842293
 
-### Assistant.e Comptabilité Auxiliaires - Alternance Janvier 2027
-- Groupe ETAM - Clichy - publiee 2026-12-07
-- duree a verifier - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4498610128
+### Junior Accountant Apprentice - Apprenticeship
+- Scaleway - Paris - publiee 2026-12-08
+- duree a verifier - mot-cle : accountant
+- https://www.linkedin.com/jobs/view/4497408467
 
-### Comptable général en Alternance
-- Cortille - Toulouse et périphérie - publiee 2026-12-07
+### Assistant comptable en alternance
+- IHECF - Institut des Hautes Etudes Comptables et Financières - Vannes - publiee 2026-12-08
 - duree a verifier - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4496479464
+- https://www.linkedin.com/jobs/view/4499823924
+
+### Alternant controle de gestion
+- Legrand France - Sillé-le-Guillaume - publiee 2026-12-08
+- duree a verifier - mot-cle : controle de gestion
+- https://www.linkedin.com/jobs/view/4500022017
 
