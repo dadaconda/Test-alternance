@@ -1,154 +1,104 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-07 21:43 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-08 20:15 UTC_
 
-**29 offre(s)**, dont **29 nouvelle(s)** depuis le dernier passage.
-_19 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**19 offre(s)**, dont **19 nouvelle(s)** depuis le dernier passage.
+_18 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Assistant Gestionnaire Recouvrement (H/F) - Stage
-- Caisse d'Epargne Languedoc-Roussillon - Montpellier - publiee 2026-12-07
-- mot-cle : recouvrement
-- https://www.linkedin.com/jobs/view/4496493697
-
-### Business Analyst - HQ FP&A - Internship - March 2027
-- Pernod Ricard - Ville de Paris - publiee 2026-12-07
-- mot-cle : fp&a
-- https://www.linkedin.com/jobs/view/4499274133
-
-### Chargé de Mission Reporting Extra-Financiers ESG - F/H - Stage
-- FDJ UNITED - Boulogne-Billancourt - publiee 2026-12-07
+### Stage Consultant Audit & Process — Finance & Data H/F
+- Protiviti France - Ville de Paris - publiee 2026-12-08
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499245156
+- https://www.linkedin.com/jobs/view/4496894099
 
-### STAGE - Responsable Adjoint Corporate Finance H/F
-- LCL - Toulouse - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499236683
-
-### Stage - Contrôleur financier
-- SAUR - Issy-les-Moulineaux - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4496482793
-
-### Stage en Front Office - Ingénierie Financière (f/m/d)
-- HSBC - Courbevoie - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499418129
-
-### Stage - Assistant.e comptable (H/F)
-- BD - Grenoble - publiee 2026-12-07
+### Stage 2027 Comptable Auxiliaire H/F
+- Crédit Agricole Personal Finance & Mobility - Roubaix - publiee 2026-12-08
 - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4499405580
+- https://www.linkedin.com/jobs/view/4500044358
 
-### Stage Ingénieur Financier (F/H)
-- Ofi Invest Asset Management - Issy-les-Moulineaux - publiee 2026-12-07
+### Junior Analyst Intern - Financial Solutions Transaction - EMEA
+- SCOR - Paris - publiee 2026-12-08
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499263662
+- https://www.linkedin.com/jobs/view/4499869732
 
-### Stage - Analyste financier (H/F)
-- Banque de France - Strasbourg - publiee 2026-12-07
+### STAGE - Assistant/Assistante Banquier Privé (F/H)
+- Banque Transatlantique - Nantes - publiee 2026-12-08
+- mot-cle : banquier
+- https://www.linkedin.com/jobs/view/4498665970
+
+### Chargé d'études actuarielles rémunération (F/H) - Stage
+- AXA en France - Nanterre - publiee 2026-12-08
+- mot-cle : actuar
+- https://www.linkedin.com/jobs/view/4497423965
+
+### Stage - Trésorerie
+- CEVA SANTE ANIMALE - Libourne - publiee 2026-12-08
+- mot-cle : tresorerie
+- https://www.linkedin.com/jobs/view/4497461433
+
+### Expert comptable stagiaire - mémorialiste - diplomé H/F
+- Talents AEC - Paris - publiee 2026-12-08
+- mot-cle : comptab
+- https://www.linkedin.com/jobs/view/4497430332
+
+### Stage 6 mois en Suivi et Gestion Budgétaire (Département réseau)
+- AXA en France - Paris - publiee 2026-12-08
+- mot-cle : budgetaire
+- https://www.linkedin.com/jobs/view/4497472376
+
+### Stagiaire Compliance F/H
+- Sodebo - Montaigu-Vendée - publiee 2026-12-08
+- mot-cle : compliance
+- https://www.linkedin.com/jobs/view/4499872953
+
+### Stage de fin d'études - Assistant gestion financière - 6 mois H/F
+- Groupama Grand Est - Dijon - publiee 2026-12-08
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4496805795
+- https://www.linkedin.com/jobs/view/4499848201
 
-### Stage pôle consolidation (F/H)
-- RSM France - Lyon - publiee 2026-12-07
+### Stage - Assistant juridique - Conformité (F/H)
+- Aéroport Toulouse-Blagnac - Blagnac - publiee 2026-12-08
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4497464041
+
+### Stage 6 mois en Suivi et Gestion Budgétaire (Département réseau)
+- AXA Group Operations - Paris - publiee 2026-12-08
+- mot-cle : budgetaire
+- https://www.linkedin.com/jobs/view/4500009404
+
+### Stage - Contrôleur / Contrôleuse de Gestion
+- SPORTFIVE - Boulogne-Billancourt - publiee 2026-12-08
+- mot-cle : controleuse de gestion
+- https://www.linkedin.com/jobs/view/4499012629
+
+### Intern - Finance Transformation & PMO - ENGIE B2B
+- ENGIE - International Supply & Energy Management - La Garenne-Colombes - publiee 2026-12-08
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4500049334
+
+### STAGE - INGENIEUR PILOTAGE BUDGETAIRE IT & AUTOMATISATION F/H
+- AG2R LA MONDIALE - Paris - publiee 2026-12-08
+- mot-cle : budgetaire
+- https://www.linkedin.com/jobs/view/4497429308
+
+### Stage - Analyste - Finance
+- Collaboration Capital - Marseille - publiee 2026-12-08
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4499219767
+
+### Stage - Finance IA & Data H/F
+- Aldes Groupe - Vénissieux - publiee 2026-12-08
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4496891840
+
+### Stage Consolidation
+- Séché Environnement - Laval - publiee 2026-12-07
 - mot-cle : consolidation
-- https://www.linkedin.com/jobs/view/4499405358
+- https://www.linkedin.com/jobs/view/4499439744
 
-### Stagiaire – Ingénierie des Processus & Gouvernance M&A F/H
-- KNDS France - Saint-Gervais - publiee 2026-12-07
-- mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4496470876
-
-### Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)
-- FAYAT Group - Nice - publiee 2026-12-07
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4496467196
-
-### Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)
-- Fayat Énergie Services Grands Projets - Bagneux - publiee 2026-12-07
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4498427024
-
-### Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)
-- Fayat Énergie Services Grands Projets - Clichy - publiee 2026-12-07
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4498411479
-
-### Stage expertise comptable (césure/Janvier 2027) - Paris 15e F/H
-- GMBA | Conseil, Expertise comptable & Audit - Ville de Paris - publiee 2026-12-07
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4496458858
-
-### Stage Comptabilité Fiscale - Mars 2027
-- Rothschild & Co - Paris - publiee 2026-12-07
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4499231929
-
-### Stage - Contrôle de gestion H/F
-- Air Liquide - Bagneux - publiee 2026-12-07
-- mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4499248174
-
-### Stage de Fin d'Etudes / PFE - Chargé(e) de projet Transformation Comptable & Facturation Électronique
-- FAYAT Group - Viry-Châtillon - publiee 2026-12-07
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4496464457
-
-### STAGE Gestionnaire Comptable et Financier Pays - Accounting Specialist (H/F)
-- Decathlon France - Lille - publiee 2026-12-07
+### Stage Mars Wrigley 6 mois - MyM&M’s Digital Europe Finance team - Haguenau Janvier 2026
+- Mars - Haguenau - publiee 2026-12-07
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498608034
-
-### Stage - Asset Management (H/F)
-- GreenYellow - Puteaux - publiee 2026-12-07
-- mot-cle : asset management
-- https://www.linkedin.com/jobs/view/4498422174
-
-### Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)
-- FAYAT Group - Bagneux - publiee 2026-12-07
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4496808242
-
-### Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)
-- Fayat Énergie Services Grands Projets - Nice - publiee 2026-12-07
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4498098912
-
-### Expert-Comptable Stagiaire ou Mémorialiste (H/F)
-- ŌDAS CONSEIL - Levallois-Perret - publiee 2026-12-07
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4499244519
-
-### Stagiaire Gestionnaire indemnisation et recouvrement (H/F)
-- Coface - Bois-Colombes - publiee 2026-12-07
-- mot-cle : recouvrement
-- https://www.linkedin.com/jobs/view/4499247275
-
-### Stage : Finance
-- Hyatt - Cannes - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499268615
-
-### Auditeur financier - Stage de fin d'études -Strasbourg - Janvier 2028 H/F
-- Forvis Mazars en France - Strasbourg - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498499296
-
-### (Stage) Middle Officer Coverage Corporate & Family Office H/F
-- Crédit Mutuel Arkéa - Ville de Paris - publiee 2026-12-07
-- mot-cle : middle office
-- https://www.linkedin.com/jobs/view/4496474151
-
-### Finance Intern
-- Geely Auto France - Ville de Paris - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499217750
-
-### Finance Operations Intern (H/F)
-- Certalis - Ville de Paris - publiee 2026-12-07
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4499260711
+- https://www.linkedin.com/jobs/view/4499468149
 
