@@ -1,109 +1,99 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-11 01:25 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-12 01:24 UTC_
 
-**20 offre(s)**, dont **20 nouvelle(s)** depuis le dernier passage.
+**18 offre(s)**, dont **18 nouvelle(s)** depuis le dernier passage.
 _19 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### STAGE - Assistant Trésorerie H/F
-- LCL - Villejuif - publiee 2026-12-10
-- mot-cle : tresorerie
-- https://www.linkedin.com/jobs/view/4500854160
+### Stage Finance - Direction financière
+- HomeExchange - Ville de Paris - publiee 2026-12-11
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4500155145
 
-### STAGE ASSISTANT BANQUIER PRIVE
-- Société Générale - Bordeaux - publiee 2026-12-10
-- mot-cle : banquier
-- https://www.linkedin.com/jobs/view/4498765879
+### Stage - Business Analyst - Services Financiers - Nantes
+- Sopra Steria - Nantes - publiee 2026-12-11
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4501343215
 
-### Stage - Compliance - Risques & Contrôle - H/F
-- Schneider Electric - Nanterre - publiee 2026-12-10
-- mot-cle : compliance
-- https://www.linkedin.com/jobs/view/4500683645
+### ASSET MANAGEMENT IMMOBILIER EN STAGE F/H
+- Plesio - Courbevoie - publiee 2026-12-11
+- mot-cle : asset management
+- https://www.linkedin.com/jobs/view/4500125341
 
-### Quant Research Analyst – 6-months Internship F/M
-- Candriam - Paris - publiee 2026-12-10
-- mot-cle : quant
-- https://www.linkedin.com/jobs/view/4500698820
-
-### Stage assistant banquier privé
-- Société Générale - Valence - publiee 2026-12-10
-- mot-cle : banquier
-- https://www.linkedin.com/jobs/view/4498782058
-
-### Alternance Stagiaire - Comptable H/F
-- OpenClassrooms - Paris - publiee 2026-12-10
+### Stage Expertise Comptable - Janvier à Juin 2027 H/F
+- Orial - Lyon - publiee 2026-12-11
 - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4501059835
+- https://www.linkedin.com/jobs/view/4501535639
 
-### Stagiaire Finance (H/F)
-- Airelles - Saint-Tropez - publiee 2026-12-10
+### Stage - 6 mois - Gestionnaire Trade Finance F/H
+- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-11
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498712379
+- https://www.linkedin.com/jobs/view/4499176979
 
-### Stage 6 mois - Corporate Development & Compliance (H/F)
-- Sogelink France - Lyon et périphérie - publiee 2026-12-10
+### Asset Management - Mandat tiers en stage F/H
+- Plesio - Courbevoie - publiee 2026-12-11
+- mot-cle : asset management
+- https://www.linkedin.com/jobs/view/4500119541
+
+### Stage - Assistant Contrôleur de Gestion Production & Grands Comptes
+- To Bot or not Bot? - Clichy - publiee 2026-12-11
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4500174590
+
+### Stage Finance - Direction financière
+- HomeExchange - Paris - publiee 2026-12-11
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4500145445
+
+### STAGE - Chargé d'études actuarielles S2 et IFRS17 H/F H/F
+- Crédit Agricole Assurances - Paris - publiee 2026-12-11
+- mot-cle : actuar
+- https://www.linkedin.com/jobs/view/4501512055
+
+### Stage - Finance & Comptabilité
+- Numberly - Paris - publiee 2026-12-11
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4500164543
+
+### Stage - 6 mois - Analyste Risque de Contrepartie F/H
+- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-11
+- mot-cle : analyste risqu
+- https://www.linkedin.com/jobs/view/4499198126
+
+### Stage BAC+4/5 - Compliance Export & Flux Opérationnels F/H/D
+- bioMérieux - Lyon - publiee 2026-12-11
 - mot-cle : compliance
-- https://www.linkedin.com/jobs/view/4498759311
+- https://www.linkedin.com/jobs/view/4499138569
 
-### Quantitative Researcher Internship
-- CHEManager International - Paris - publiee 2026-12-10
-- mot-cle : quantitative
-- https://www.linkedin.com/jobs/view/4499714730
+### STAGE - Chargé de Middle Office UC H/F H/F
+- Crédit Agricole Assurances - Paris - publiee 2026-12-11
+- mot-cle : middle office
+- https://www.linkedin.com/jobs/view/4501385882
 
-### STAGE BANQUIER PATRIMONIAL
-- Société Générale - Caen - publiee 2026-12-10
+### Stage banquier patrimonial
+- Société Générale - Brest - publiee 2026-12-11
 - mot-cle : banquier
-- https://www.linkedin.com/jobs/view/4498764895
+- https://www.linkedin.com/jobs/view/4499196062
 
-### Stage - Contrôle de gestion H/F
-- Alan Allman Associates - Colomiers - publiee 2026-12-10
-- mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4498390720
-
-### Stage: Finance
-- The Unbound Collection by Hyatt - Cannes - publiee 2026-12-10
+### INTERNSHIP - Finance & Tax Digitalization - January 2027 - (M/F)
+- Danone - Paris - publiee 2026-12-11
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501058021
+- https://www.linkedin.com/jobs/view/4492751793
 
-### Stage Sécurité Financière (H/F) - Direction de la Conformité CEPAC
-- Caisse d'Epargne CEPAC - Marseille - publiee 2026-12-10
+### CVIS Finance Intern – Commercial, Product & Strategic Initiatives / Stage en Finance CVIS – Finance commerciale, Finance produit et Projets stratégiques (H/F)
+- GE HealthCare - Buc - publiee 2026-12-11
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498783144
+- https://www.linkedin.com/jobs/view/4501538253
 
-### Stage Ingénieur Sécurité Industrielle - Conformité et Intégration de Nouvelles Machines
-- Schneider Electric - Charente - publiee 2026-12-10
-- mot-cle : conformite
-- https://www.linkedin.com/jobs/view/4499687645
-
-### Stage consultant scientifique financement de l'innovation secteurs CHIMIE - BIOLOGIE - AGRO F/H
-- Deloitte - La Défense - publiee 2026-12-10
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4466119470
-
-### Stagiaire Ingénieur Études de Prix : Optimisation financière F/H
-- FAYAT Group - Perpignan - publiee 2026-12-10
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4498742341
-
-### Internship- Compliance officer (H/F) -March 2027
-- Tikehau Capital - Paris - publiee 2026-12-10
+### AI IT Governance and Compliance Intern
+- Viridien - Massy - publiee 2026-12-11
 - mot-cle : compliance
-- https://www.linkedin.com/jobs/view/4500894098
+- https://www.linkedin.com/jobs/view/4499516161
 
-### STAGE - Pôle Expert Patrimonial
-- Société Générale - Ville de Paris - publiee 2026-12-10
-- mot-cle : patrimonial
-- https://www.linkedin.com/jobs/view/4498776353
-
-### internship 2 months finance business partnering
-- Sanofi - Gentilly - publiee 2026-12-10
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4500807694
-
-### M&A Internship (July 2027)
-- Lincoln International - Paris - publiee 2026-12-10
+### INTERNSHIP - STRATEGY AND M&A - PARIS - S1 2027
+- Eurazeo - Paris - publiee 2026-12-11
 - mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4500689597
+- https://www.linkedin.com/jobs/view/4499123827
 

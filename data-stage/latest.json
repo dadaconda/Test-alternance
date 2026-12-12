@@ -1,211 +1,191 @@
 {
-  "generatedAt": "2026-12-11T01:25:50.0279938Z",
+  "generatedAt": "2026-12-12T01:24:03.3834942Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 20,
-  "nouvelles": 20,
+  "total": 18,
+  "nouvelles": 18,
   "filtreRepostes": true,
   "reposteesEcartees": 19,
   "offres": [
     {
-      "id": "4500854160",
-      "intitule": "STAGE - Assistant Trésorerie H/F",
-      "entreprise": "LCL",
-      "lieu": "Villejuif",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "tresorerie",
-      "url": "https://www.linkedin.com/jobs/view/4500854160",
-      "nouvelle": true
-    },
-    {
-      "id": "4498765879",
-      "intitule": "STAGE ASSISTANT BANQUIER PRIVE",
-      "entreprise": "Société Générale",
-      "lieu": "Bordeaux",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "banquier",
-      "url": "https://www.linkedin.com/jobs/view/4498765879",
-      "nouvelle": true
-    },
-    {
-      "id": "4500683645",
-      "intitule": "Stage - Compliance - Risques & Contrôle - H/F",
-      "entreprise": "Schneider Electric",
-      "lieu": "Nanterre",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "compliance",
-      "url": "https://www.linkedin.com/jobs/view/4500683645",
-      "nouvelle": true
-    },
-    {
-      "id": "4500698820",
-      "intitule": "Quant Research Analyst – 6-months Internship F/M",
-      "entreprise": "Candriam",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "quant",
-      "url": "https://www.linkedin.com/jobs/view/4500698820",
-      "nouvelle": true
-    },
-    {
-      "id": "4498782058",
-      "intitule": "Stage assistant banquier privé",
-      "entreprise": "Société Générale",
-      "lieu": "Valence",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "banquier",
-      "url": "https://www.linkedin.com/jobs/view/4498782058",
-      "nouvelle": true
-    },
-    {
-      "id": "4501059835",
-      "intitule": "Alternance Stagiaire - Comptable H/F",
-      "entreprise": "OpenClassrooms",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4501059835",
-      "nouvelle": true
-    },
-    {
-      "id": "4498712379",
-      "intitule": "Stagiaire Finance (H/F)",
-      "entreprise": "Airelles",
-      "lieu": "Saint-Tropez",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4498712379",
-      "nouvelle": true
-    },
-    {
-      "id": "4498759311",
-      "intitule": "Stage 6 mois - Corporate Development & Compliance (H/F)",
-      "entreprise": "Sogelink France",
-      "lieu": "Lyon et périphérie",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "compliance",
-      "url": "https://www.linkedin.com/jobs/view/4498759311",
-      "nouvelle": true
-    },
-    {
-      "id": "4499714730",
-      "intitule": "Quantitative Researcher Internship",
-      "entreprise": "CHEManager International",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "quantitative",
-      "url": "https://www.linkedin.com/jobs/view/4499714730",
-      "nouvelle": true
-    },
-    {
-      "id": "4498764895",
-      "intitule": "STAGE BANQUIER PATRIMONIAL",
-      "entreprise": "Société Générale",
-      "lieu": "Caen",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "banquier",
-      "url": "https://www.linkedin.com/jobs/view/4498764895",
-      "nouvelle": true
-    },
-    {
-      "id": "4498390720",
-      "intitule": "Stage - Contrôle de gestion H/F",
-      "entreprise": "Alan Allman Associates",
-      "lieu": "Colomiers",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4498390720",
-      "nouvelle": true
-    },
-    {
-      "id": "4501058021",
-      "intitule": "Stage: Finance",
-      "entreprise": "The Unbound Collection by Hyatt",
-      "lieu": "Cannes",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4501058021",
-      "nouvelle": true
-    },
-    {
-      "id": "4498783144",
-      "intitule": "Stage Sécurité Financière (H/F) - Direction de la Conformité CEPAC",
-      "entreprise": "Caisse d'Epargne CEPAC",
-      "lieu": "Marseille",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4498783144",
-      "nouvelle": true
-    },
-    {
-      "id": "4499687645",
-      "intitule": "Stage Ingénieur Sécurité Industrielle - Conformité et Intégration de Nouvelles Machines",
-      "entreprise": "Schneider Electric",
-      "lieu": "Charente",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "conformite",
-      "url": "https://www.linkedin.com/jobs/view/4499687645",
-      "nouvelle": true
-    },
-    {
-      "id": "4466119470",
-      "intitule": "Stage consultant scientifique financement de l'innovation secteurs CHIMIE - BIOLOGIE - AGRO F/H",
-      "entreprise": "Deloitte",
-      "lieu": "La Défense",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4466119470",
-      "nouvelle": true
-    },
-    {
-      "id": "4498742341",
-      "intitule": "Stagiaire Ingénieur Études de Prix : Optimisation financière F/H",
-      "entreprise": "FAYAT Group",
-      "lieu": "Perpignan",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4498742341",
-      "nouvelle": true
-    },
-    {
-      "id": "4500894098",
-      "intitule": "Internship- Compliance officer (H/F) -March 2027",
-      "entreprise": "Tikehau Capital",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "compliance",
-      "url": "https://www.linkedin.com/jobs/view/4500894098",
-      "nouvelle": true
-    },
-    {
-      "id": "4498776353",
-      "intitule": "STAGE - Pôle Expert Patrimonial",
-      "entreprise": "Société Générale",
+      "id": "4500155145",
+      "intitule": "Stage Finance - Direction financière",
+      "entreprise": "HomeExchange",
       "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-10",
-      "matchFinance": "patrimonial",
-      "url": "https://www.linkedin.com/jobs/view/4498776353",
-      "nouvelle": true
-    },
-    {
-      "id": "4500807694",
-      "intitule": "internship 2 months finance business partnering",
-      "entreprise": "Sanofi",
-      "lieu": "Gentilly",
-      "datePubliee": "2026-12-10",
+      "datePubliee": "2026-12-11",
       "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4500807694",
+      "url": "https://www.linkedin.com/jobs/view/4500155145",
       "nouvelle": true
     },
     {
-      "id": "4500689597",
-      "intitule": "M&A Internship (July 2027)",
-      "entreprise": "Lincoln International",
+      "id": "4501343215",
+      "intitule": "Stage - Business Analyst - Services Financiers - Nantes",
+      "entreprise": "Sopra Steria",
+      "lieu": "Nantes",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501343215",
+      "nouvelle": true
+    },
+    {
+      "id": "4500125341",
+      "intitule": "ASSET MANAGEMENT IMMOBILIER EN STAGE F/H",
+      "entreprise": "Plesio",
+      "lieu": "Courbevoie",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "asset management",
+      "url": "https://www.linkedin.com/jobs/view/4500125341",
+      "nouvelle": true
+    },
+    {
+      "id": "4501535639",
+      "intitule": "Stage Expertise Comptable - Janvier à Juin 2027 H/F",
+      "entreprise": "Orial",
+      "lieu": "Lyon",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4501535639",
+      "nouvelle": true
+    },
+    {
+      "id": "4499176979",
+      "intitule": "Stage - 6 mois - Gestionnaire Trade Finance F/H",
+      "entreprise": "Natixis Corporate & Investment Banking",
       "lieu": "Paris",
-      "datePubliee": "2026-12-10",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4499176979",
+      "nouvelle": true
+    },
+    {
+      "id": "4500119541",
+      "intitule": "Asset Management - Mandat tiers en stage F/H",
+      "entreprise": "Plesio",
+      "lieu": "Courbevoie",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "asset management",
+      "url": "https://www.linkedin.com/jobs/view/4500119541",
+      "nouvelle": true
+    },
+    {
+      "id": "4500174590",
+      "intitule": "Stage - Assistant Contrôleur de Gestion Production & Grands Comptes",
+      "entreprise": "To Bot or not Bot?",
+      "lieu": "Clichy",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "controleur de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4500174590",
+      "nouvelle": true
+    },
+    {
+      "id": "4500145445",
+      "intitule": "Stage Finance - Direction financière",
+      "entreprise": "HomeExchange",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4500145445",
+      "nouvelle": true
+    },
+    {
+      "id": "4501512055",
+      "intitule": "STAGE - Chargé d'études actuarielles S2 et IFRS17 H/F H/F",
+      "entreprise": "Crédit Agricole Assurances",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "actuar",
+      "url": "https://www.linkedin.com/jobs/view/4501512055",
+      "nouvelle": true
+    },
+    {
+      "id": "4500164543",
+      "intitule": "Stage - Finance & Comptabilité",
+      "entreprise": "Numberly",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4500164543",
+      "nouvelle": true
+    },
+    {
+      "id": "4499198126",
+      "intitule": "Stage - 6 mois - Analyste Risque de Contrepartie F/H",
+      "entreprise": "Natixis Corporate & Investment Banking",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "analyste risqu",
+      "url": "https://www.linkedin.com/jobs/view/4499198126",
+      "nouvelle": true
+    },
+    {
+      "id": "4499138569",
+      "intitule": "Stage BAC+4/5 - Compliance Export & Flux Opérationnels F/H/D",
+      "entreprise": "bioMérieux",
+      "lieu": "Lyon",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "compliance",
+      "url": "https://www.linkedin.com/jobs/view/4499138569",
+      "nouvelle": true
+    },
+    {
+      "id": "4501385882",
+      "intitule": "STAGE - Chargé de Middle Office UC H/F H/F",
+      "entreprise": "Crédit Agricole Assurances",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "middle office",
+      "url": "https://www.linkedin.com/jobs/view/4501385882",
+      "nouvelle": true
+    },
+    {
+      "id": "4499196062",
+      "intitule": "Stage banquier patrimonial",
+      "entreprise": "Société Générale",
+      "lieu": "Brest",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "banquier",
+      "url": "https://www.linkedin.com/jobs/view/4499196062",
+      "nouvelle": true
+    },
+    {
+      "id": "4492751793",
+      "intitule": "INTERNSHIP - Finance & Tax Digitalization - January 2027 - (M/F)",
+      "entreprise": "Danone",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4492751793",
+      "nouvelle": true
+    },
+    {
+      "id": "4501538253",
+      "intitule": "CVIS Finance Intern – Commercial, Product & Strategic Initiatives / Stage en Finance CVIS – Finance commerciale, Finance produit et Projets stratégiques (H/F)",
+      "entreprise": "GE HealthCare",
+      "lieu": "Buc",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501538253",
+      "nouvelle": true
+    },
+    {
+      "id": "4499516161",
+      "intitule": "AI IT Governance and Compliance Intern",
+      "entreprise": "Viridien",
+      "lieu": "Massy",
+      "datePubliee": "2026-12-11",
+      "matchFinance": "compliance",
+      "url": "https://www.linkedin.com/jobs/view/4499516161",
+      "nouvelle": true
+    },
+    {
+      "id": "4499123827",
+      "intitule": "INTERNSHIP - STRATEGY AND M&A - PARIS - S1 2027",
+      "entreprise": "Eurazeo",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-11",
       "matchFinance": "m&a",
-      "url": "https://www.linkedin.com/jobs/view/4500689597",
+      "url": "https://www.linkedin.com/jobs/view/4499123827",
       "nouvelle": true
     }
   ]
