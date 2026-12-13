@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-12T23:44:11.4192990Z",
+  "generatedAt": "2026-12-13T23:31:07.3248063Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 1,
+  "nouvelles": 1,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 5,
-  "offres": []
+  "reposteesEcartees": 1,
+  "offres": [
+    {
+      "id": "4501738735",
+      "intitule": "Alternance – Contrôleur de Gestion et Reporting Financier (Daélia) (H/F)",
+      "entreprise": "Galileo Global Education",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-13",
+      "duree24": false,
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501738735",
+      "nouvelle": true
+    }
+  ]
 }
