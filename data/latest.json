@@ -1,34 +1,11 @@
 {
-  "generatedAt": "2026-12-12T01:12:53.6701081Z",
+  "generatedAt": "2026-12-12T23:44:11.4192990Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 2,
-  "nouvelles": 2,
+  "total": 0,
+  "nouvelles": 0,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 0,
-  "offres": [
-    {
-      "id": "4500188018",
-      "intitule": "ALTERNANT CONTROLEUR DE GESTION H/F",
-      "entreprise": "Transdev France",
-      "lieu": "Bailly-Romainvilliers",
-      "datePubliee": "2026-12-11",
-      "duree24": false,
-      "matchFinance": "controleur de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4500188018",
-      "nouvelle": true
-    },
-    {
-      "id": "4499186101",
-      "intitule": "ALTERNANCE Contrôleur Financier BU Rail H/F",
-      "entreprise": "Africa Global Logistics",
-      "lieu": "Puteaux",
-      "datePubliee": "2026-12-11",
-      "duree24": false,
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4499186101",
-      "nouvelle": true
-    }
-  ]
+  "reposteesEcartees": 5,
+  "offres": []
 }
