@@ -1,81 +1,21 @@
 {
-  "generatedAt": "2026-12-12T23:57:50.9695860Z",
+  "generatedAt": "2026-12-13T23:42:01.1070840Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 7,
-  "nouvelles": 7,
+  "total": 1,
+  "nouvelles": 1,
   "filtreRepostes": true,
-  "reposteesEcartees": 14,
+  "reposteesEcartees": 10,
   "offres": [
     {
-      "id": "4484536451",
-      "intitule": "Stagiaire de fin d'étude Consultant(e) Transformation de la Fonction Finance - Paris - Janvier 2027 (H/F)",
-      "entreprise": "Forvis Mazars en France",
-      "lieu": "Levallois-Perret",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4484536451",
-      "nouvelle": true
-    },
-    {
-      "id": "4484971804",
-      "intitule": "Stagiaire de fin d’études - Auditeur Financier - Septembre 2027 - F/H",
-      "entreprise": "PwC France",
-      "lieu": "Toulouse",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4484971804",
-      "nouvelle": true
-    },
-    {
-      "id": "4500581691",
-      "intitule": "Quant Research Analyst - 6-months Internship F/M",
-      "entreprise": "CHEManager International",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "quant",
-      "url": "https://www.linkedin.com/jobs/view/4500581691",
-      "nouvelle": true
-    },
-    {
-      "id": "4491952501",
-      "intitule": "Stage - 6 mois - Juriste droit des affaires ou financier F/H",
-      "entreprise": "Natixis Corporate & Investment Banking",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4491952501",
-      "nouvelle": true
-    },
-    {
-      "id": "4484986209",
-      "intitule": "Stagiaire de fin d’études - Auditeur Financier - Septembre 2027 - F/H",
-      "entreprise": "PwC France",
-      "lieu": "Bordeaux",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4484986209",
-      "nouvelle": true
-    },
-    {
-      "id": "4501555129",
-      "intitule": "Stage - Développeur.se Full Stack Services Financiers - Paris",
-      "entreprise": "Sopra Steria",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4501555129",
-      "nouvelle": true
-    },
-    {
-      "id": "4493250624",
-      "intitule": "Stage - Financement de Projets Energies Décarbonées (F/H)",
-      "entreprise": "La Banque Postale",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-12",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4493250624",
+      "id": "4501780720",
+      "intitule": "M&A Origination & Business Development Internship",
+      "entreprise": "Hetmos",
+      "lieu": "Bordeaux et périphérie",
+      "datePubliee": "2026-12-13",
+      "matchFinance": "m&a",
+      "url": "https://www.linkedin.com/jobs/view/4501780720",
       "nouvelle": true
     }
   ]
