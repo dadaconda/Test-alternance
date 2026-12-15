@@ -1,21 +1,241 @@
 {
-  "generatedAt": "2026-12-13T23:42:01.1070840Z",
+  "generatedAt": "2026-12-15T04:55:52.2636164Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 1,
-  "nouvelles": 1,
+  "total": 23,
+  "nouvelles": 23,
   "filtreRepostes": true,
-  "reposteesEcartees": 10,
+  "reposteesEcartees": 14,
   "offres": [
     {
-      "id": "4501780720",
-      "intitule": "M&A Origination & Business Development Internship",
-      "entreprise": "Hetmos",
-      "lieu": "Bordeaux et périphérie",
-      "datePubliee": "2026-12-13",
+      "id": "4502268422",
+      "intitule": "[EV CHARGE] STAGIAIRE - Contrôleur de Gestion Junior H/F - 85323",
+      "entreprise": "TotalEnergies",
+      "lieu": "Nanterre",
+      "datePubliee": "2026-12-15",
+      "matchFinance": "controleur de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4502268422",
+      "nouvelle": true
+    },
+    {
+      "id": "4502228076",
+      "intitule": "Stage en Comptabilité – H/F",
+      "entreprise": "Crédit Agricole des Côtes d'Armor",
+      "lieu": "Ploufragan",
+      "datePubliee": "2026-12-15",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4502228076",
+      "nouvelle": true
+    },
+    {
+      "id": "4502226463",
+      "intitule": "Stage – Développement Corporate (LBO)",
+      "entreprise": "Novetude Santé",
+      "lieu": "Ville de Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "lbo",
+      "url": "https://www.linkedin.com/jobs/view/4502226463",
+      "nouvelle": true
+    },
+    {
+      "id": "4500323553",
+      "intitule": "Stage - Banquier Patrimonial",
+      "entreprise": "Société Générale",
+      "lieu": "Lorient",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "banquier",
+      "url": "https://www.linkedin.com/jobs/view/4500323553",
+      "nouvelle": true
+    },
+    {
+      "id": "4500303402",
+      "intitule": "STAGE – Ingénierie des Processus & Gouvernance M&A F/H",
+      "entreprise": "KNDS France",
+      "lieu": "Versailles",
+      "datePubliee": "2026-12-14",
       "matchFinance": "m&a",
-      "url": "https://www.linkedin.com/jobs/view/4501780720",
+      "url": "https://www.linkedin.com/jobs/view/4500303402",
+      "nouvelle": true
+    },
+    {
+      "id": "4499990107",
+      "intitule": "Stage - Projets Banque Privée et Gestion de Fortune (H/F)",
+      "entreprise": "Banque Populaire Grand Ouest",
+      "lieu": "Saint-Grégoire",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "banque privee",
+      "url": "https://www.linkedin.com/jobs/view/4499990107",
+      "nouvelle": true
+    },
+    {
+      "id": "4501281668",
+      "intitule": "Collaborateur.rice comptable - STAGE - MERIGNAC (33)",
+      "entreprise": "ERECApluriel",
+      "lieu": "Mérignac",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4501281668",
+      "nouvelle": true
+    },
+    {
+      "id": "4502216675",
+      "intitule": "Internship - European Sustainability and ESG Data Analytics (H/F) - Paris (February 2027)",
+      "entreprise": "PIMCO Prime Real Estate",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "esg",
+      "url": "https://www.linkedin.com/jobs/view/4502216675",
+      "nouvelle": true
+    },
+    {
+      "id": "4501259042",
+      "intitule": "Stage de fin d'études - Consultant performance & transformation de la fonction finance- Lyon - Début 2027 - H/F",
+      "entreprise": "Forvis Mazars en France",
+      "lieu": "Lyon",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501259042",
+      "nouvelle": true
+    },
+    {
+      "id": "4501985797",
+      "intitule": "Stage gestionnaire d'actifs financiers",
+      "entreprise": "Mutuelle de Poitiers Assurances",
+      "lieu": "Ligugé",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501985797",
+      "nouvelle": true
+    },
+    {
+      "id": "4500939945",
+      "intitule": "Chef de Mission ou Expert-Comptable Stagiaire - H/F",
+      "entreprise": "Cerfrance Alliance Massif Central",
+      "lieu": "Avignon",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4500939945",
+      "nouvelle": true
+    },
+    {
+      "id": "4501257138",
+      "intitule": "Stage de Fin d'Etudes - Auditeur financier - Grenoble - Janvier 2028 - H/F",
+      "entreprise": "Forvis Mazars en France",
+      "lieu": "Grenoble",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501257138",
+      "nouvelle": true
+    },
+    {
+      "id": "4500973775",
+      "intitule": "Stagiaire Gestion de Portefeuilles - F/H",
+      "entreprise": "GazelEnergie",
+      "lieu": "Courbevoie",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "gestion de portefeuille",
+      "url": "https://www.linkedin.com/jobs/view/4500973775",
+      "nouvelle": true
+    },
+    {
+      "id": "4499980740",
+      "intitule": "STAGE – CONTRÔLEUR DE GESTION JUNIOR (H/F)",
+      "entreprise": "Vulcain Engineering Group",
+      "lieu": "Neuilly-sur-Seine",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "controleur de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4499980740",
+      "nouvelle": true
+    },
+    {
+      "id": "4501997893",
+      "intitule": "Stagiaire Fusions-Acquisitions - H/F",
+      "entreprise": "CVE (Changeons Notre Vision de l'Energie)",
+      "lieu": "Marseille et périphérie",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "fusions-acquisitions",
+      "url": "https://www.linkedin.com/jobs/view/4501997893",
+      "nouvelle": true
+    },
+    {
+      "id": "4502249213",
+      "intitule": "Stage - Responsable Trésorerie H/F",
+      "entreprise": "SMAC - Enveloppe du bâtiment / Etanchéité",
+      "lieu": "Issy-les-Moulineaux",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "tresorerie",
+      "url": "https://www.linkedin.com/jobs/view/4502249213",
+      "nouvelle": true
+    },
+    {
+      "id": "4500323551",
+      "intitule": "Stage Assistant Chargé de Relations Bancaires en Middle Office Grandes Entreprises",
+      "entreprise": "Société Générale",
+      "lieu": "Ville de Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "middle office",
+      "url": "https://www.linkedin.com/jobs/view/4500323551",
+      "nouvelle": true
+    },
+    {
+      "id": "4502216429",
+      "intitule": "Stage en Middle Office – H/F",
+      "entreprise": "Crédit Agricole des Côtes d'Armor",
+      "lieu": "Ploufragan",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "middle office",
+      "url": "https://www.linkedin.com/jobs/view/4502216429",
+      "nouvelle": true
+    },
+    {
+      "id": "4501264345",
+      "intitule": "Stage - Analyste Asset Management",
+      "entreprise": "Nhood Services France",
+      "lieu": "Ville de Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "asset management",
+      "url": "https://www.linkedin.com/jobs/view/4501264345",
+      "nouvelle": true
+    },
+    {
+      "id": "4500994120",
+      "intitule": "Intern CPA Specialised Finance",
+      "entreprise": "Standard Chartered",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4500994120",
+      "nouvelle": true
+    },
+    {
+      "id": "4501245743",
+      "intitule": "Stagiaire Analyste FP&A (H/F)",
+      "entreprise": "Linxea",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "fp&a",
+      "url": "https://www.linkedin.com/jobs/view/4501245743",
+      "nouvelle": true
+    },
+    {
+      "id": "4501226825",
+      "intitule": "Stagiaire ESG Data Quality - Mars 2027",
+      "entreprise": "WeeFin",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "esg",
+      "url": "https://www.linkedin.com/jobs/view/4501226825",
+      "nouvelle": true
+    },
+    {
+      "id": "4501235937",
+      "intitule": "Stage de fin d'études - Auditeur financier - Lyon - Janvier 2028 - H/F",
+      "entreprise": "Forvis Mazars en France",
+      "lieu": "Lyon",
+      "datePubliee": "2026-12-14",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4501235937",
       "nouvelle": true
     }
   ]
