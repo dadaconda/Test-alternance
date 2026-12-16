@@ -1,124 +1,86 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-15 04:55 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-16 03:38 UTC_
 
-**23 offre(s)**, dont **23 nouvelle(s)** depuis le dernier passage.
+**15 offre(s)**, dont **14 nouvelle(s)** depuis le dernier passage.
 _14 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### [EV CHARGE] STAGIAIRE - Contrôleur de Gestion Junior H/F - 85323
-- TotalEnergies - Nanterre - publiee 2026-12-15
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4502268422
-
-### Stage en Comptabilité – H/F
-- Crédit Agricole des Côtes d'Armor - Ploufragan - publiee 2026-12-15
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4502228076
-
-### Stage – Développement Corporate (LBO)
-- Novetude Santé - Ville de Paris - publiee 2026-12-14
-- mot-cle : lbo
-- https://www.linkedin.com/jobs/view/4502226463
-
-### Stage - Banquier Patrimonial
-- Société Générale - Lorient - publiee 2026-12-14
+### Stage Assistant Banquier Privé
+- Société Générale - Nouvelle-Aquitaine, France - publiee 2026-12-16
 - mot-cle : banquier
-- https://www.linkedin.com/jobs/view/4500323553
+- https://www.linkedin.com/jobs/view/4501102272
 
-### STAGE – Ingénierie des Processus & Gouvernance M&A F/H
-- KNDS France - Versailles - publiee 2026-12-14
-- mot-cle : m&a
-- https://www.linkedin.com/jobs/view/4500303402
+### Stage Conformités réglementaires et environnementales H/F
+- Veolia - Vaulx-en-Velin - publiee 2026-12-15
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4502643768
 
-### Stage - Projets Banque Privée et Gestion de Fortune (H/F)
-- Banque Populaire Grand Ouest - Saint-Grégoire - publiee 2026-12-14
-- mot-cle : banque privee
-- https://www.linkedin.com/jobs/view/4499990107
+### Stagiaire Consultant Consolidation - Janvier 2027
+- Nexia S&A - Paris - publiee 2026-12-15
+- mot-cle : consolidation
+- https://www.linkedin.com/jobs/view/4502699584
 
-### Collaborateur.rice comptable - STAGE - MERIGNAC (33)
-- ERECApluriel - Mérignac - publiee 2026-12-14
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4501281668
-
-### Internship - European Sustainability and ESG Data Analytics (H/F) - Paris (February 2027)
-- PIMCO Prime Real Estate - Paris - publiee 2026-12-14
+### ESG & Sustainability Intern
+- Omnes Capital - Ville de Paris - publiee 2026-12-15
 - mot-cle : esg
-- https://www.linkedin.com/jobs/view/4502216675
+- https://www.linkedin.com/jobs/view/4500705549
 
-### Stage de fin d'études - Consultant performance & transformation de la fonction finance- Lyon - Début 2027 - H/F
-- Forvis Mazars en France - Lyon - publiee 2026-12-14
+### Stage - Recouvrement Immo et Mutualisme H/F
+- Crédit Agricole Pyrénées Gascogne - Serres-Castet - publiee 2026-12-15
+- mot-cle : recouvrement
+- https://www.linkedin.com/jobs/view/4501832732
+
+### ANALYSTE FINANCIER STAGIAIRE - EVALUATION FINANCIERE (H/F)
+- FINEXSI - Ville de Paris - publiee 2026-12-15
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501259042
+- https://www.linkedin.com/jobs/view/4502679634
 
-### Stage gestionnaire d'actifs financiers
-- Mutuelle de Poitiers Assurances - Ligugé - publiee 2026-12-14
+### Internship - Group Financial Planning & Analysis (FP&A) | Business Plan
+- CMA CGM - Marseille - publiee 2026-12-15
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501985797
+- https://www.linkedin.com/jobs/view/4501820737
 
-### Chef de Mission ou Expert-Comptable Stagiaire - H/F
-- Cerfrance Alliance Massif Central - Avignon - publiee 2026-12-14
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4500939945
-
-### Stage de Fin d'Etudes - Auditeur financier - Grenoble - Janvier 2028 - H/F
-- Forvis Mazars en France - Grenoble - publiee 2026-12-14
+### Stage Financements Structurés - 1er semestre 2029
+- Ashurst Perkins Coie - Paris - publiee 2026-12-15
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501257138
+- https://www.linkedin.com/jobs/view/4500794077
 
-### Stagiaire Gestion de Portefeuilles - F/H
-- GazelEnergie - Courbevoie - publiee 2026-12-14
-- mot-cle : gestion de portefeuille
-- https://www.linkedin.com/jobs/view/4500973775
+### Stage - Éthique & Conformité (H/F)
+- Roquette - La Madeleine - publiee 2026-12-15
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4502644680
 
-### STAGE – CONTRÔLEUR DE GESTION JUNIOR (H/F)
-- Vulcain Engineering Group - Neuilly-sur-Seine - publiee 2026-12-14
-- mot-cle : controleur de gestion
-- https://www.linkedin.com/jobs/view/4499980740
-
-### Stagiaire Fusions-Acquisitions - H/F
-- CVE (Changeons Notre Vision de l'Energie) - Marseille et périphérie - publiee 2026-12-14
-- mot-cle : fusions-acquisitions
-- https://www.linkedin.com/jobs/view/4501997893
-
-### Stage - Responsable Trésorerie H/F
-- SMAC - Enveloppe du bâtiment / Etanchéité - Issy-les-Moulineaux - publiee 2026-12-14
-- mot-cle : tresorerie
-- https://www.linkedin.com/jobs/view/4502249213
-
-### Stage Assistant Chargé de Relations Bancaires en Middle Office Grandes Entreprises
-- Société Générale - Ville de Paris - publiee 2026-12-14
-- mot-cle : middle office
-- https://www.linkedin.com/jobs/view/4500323551
-
-### Stage en Middle Office – H/F
-- Crédit Agricole des Côtes d'Armor - Ploufragan - publiee 2026-12-14
-- mot-cle : middle office
-- https://www.linkedin.com/jobs/view/4502216429
-
-### Stage - Analyste Asset Management
-- Nhood Services France - Ville de Paris - publiee 2026-12-14
-- mot-cle : asset management
-- https://www.linkedin.com/jobs/view/4501264345
-
-### Intern CPA Specialised Finance
-- Standard Chartered - Paris - publiee 2026-12-14
+### Stage de Fin d'étude en Ingénierie Financière Quantitative
+- Ensimag Alumni - Paris - publiee 2026-12-15
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4500994120
+- https://www.linkedin.com/jobs/view/4501833887
 
-### Stagiaire Analyste FP&A (H/F)
-- Linxea - Paris - publiee 2026-12-14
-- mot-cle : fp&a
-- https://www.linkedin.com/jobs/view/4501245743
-
-### Stagiaire ESG Data Quality - Mars 2027
-- WeeFin - Paris - publiee 2026-12-14
-- mot-cle : esg
-- https://www.linkedin.com/jobs/view/4501226825
-
-### Stage de fin d'études - Auditeur financier - Lyon - Janvier 2028 - H/F
-- Forvis Mazars en France - Lyon - publiee 2026-12-14
+### Finance & controlling intern
+- Marine Weather Intelligence (MWI) - Auray - publiee 2026-12-15
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501235937
+- https://www.linkedin.com/jobs/view/4501486893
+
+### Stagiaire Auditeur Financier - H/F
+- Nexia S&A - Paris - publiee 2026-12-15
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4502692914
+
+### STAGE – Comptable Revenue et Finance opérationnelle Junior
+- Edgar Suites - Paris - publiee 2026-12-15
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4501833758
+
+### Stage - Assistant Banquier Privé
+- Société Générale - Rouen - publiee 2026-12-15
+- mot-cle : banquier
+- https://www.linkedin.com/jobs/view/4500749759
+
+## Deja vues (fenetre courante)
+
+### Internship, Private Equity Performance Improvement, Paris - Start September 2027
+- Alvarez & Marsal - Paris - publiee 2026-12-15
+- mot-cle : private equity
+- https://www.linkedin.com/jobs/view/4440987718
 
