@@ -1,86 +1,96 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-16 03:38 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-16 18:51 UTC_
 
-**15 offre(s)**, dont **14 nouvelle(s)** depuis le dernier passage.
-_14 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**17 offre(s)**, dont **13 nouvelle(s)** depuis le dernier passage.
+_28 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Stage Assistant Banquier Privé
-- Société Générale - Nouvelle-Aquitaine, France - publiee 2026-12-16
-- mot-cle : banquier
-- https://www.linkedin.com/jobs/view/4501102272
+### STAGE - Appui(e) Analyste Financière F/H
+- EDF - Puteaux - publiee 2026-12-16
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4503243081
 
-### Stage Conformités réglementaires et environnementales H/F
-- Veolia - Vaulx-en-Velin - publiee 2026-12-15
+### Stagiaire en Expertise Comptable (Chinese Desk) - Neuilly sur Seine (H/F)
+- Grant Thornton France - Neuilly-sur-Seine - publiee 2026-12-16
+- mot-cle : comptab
+- https://www.linkedin.com/jobs/view/4502655161
+
+### Stagiaire - Chargé(e) d'études actuarielles risques agricoles H/F H/F
+- Groupama Assurances Mutuelles - Paris - publiee 2026-12-16
+- mot-cle : actuar
+- https://www.linkedin.com/jobs/view/4503208774
+
+### Stage - 6 mois - Ingénierie Financière Quantitative F/H
+- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-16
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4501614069
+
+### STAGE 3 MOIS - ACTUARIAT H/F
+- CNP Assurances - Issy-les-Moulineaux - publiee 2026-12-16
+- mot-cle : actuar
+- https://www.linkedin.com/jobs/view/4503071282
+
+### stage banque privée
+- Société Générale - Nice - publiee 2026-12-16
+- mot-cle : banque privee
+- https://www.linkedin.com/jobs/view/4501141942
+
+### Stagiaire Chargé(e) de projet Environnement et Conformité réglementaire H/F/NB
+- Final Advanced Materials - Didenheim - publiee 2026-12-16
 - mot-cle : conformite
-- https://www.linkedin.com/jobs/view/4502643768
+- https://www.linkedin.com/jobs/view/4503213004
 
-### Stagiaire Consultant Consolidation - Janvier 2027
-- Nexia S&A - Paris - publiee 2026-12-15
-- mot-cle : consolidation
-- https://www.linkedin.com/jobs/view/4502699584
-
-### ESG & Sustainability Intern
-- Omnes Capital - Ville de Paris - publiee 2026-12-15
-- mot-cle : esg
-- https://www.linkedin.com/jobs/view/4500705549
-
-### Stage - Recouvrement Immo et Mutualisme H/F
-- Crédit Agricole Pyrénées Gascogne - Serres-Castet - publiee 2026-12-15
-- mot-cle : recouvrement
-- https://www.linkedin.com/jobs/view/4501832732
-
-### ANALYSTE FINANCIER STAGIAIRE - EVALUATION FINANCIERE (H/F)
-- FINEXSI - Ville de Paris - publiee 2026-12-15
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4502679634
-
-### Internship - Group Financial Planning & Analysis (FP&A) | Business Plan
-- CMA CGM - Marseille - publiee 2026-12-15
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501820737
-
-### Stage Financements Structurés - 1er semestre 2029
-- Ashurst Perkins Coie - Paris - publiee 2026-12-15
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4500794077
-
-### Stage - Éthique & Conformité (H/F)
-- Roquette - La Madeleine - publiee 2026-12-15
+### STAGE Chargé(e) de projet Achats : Conformité & Qualification Fournisseurs (H/F)
+- Quipment - Nancy - publiee 2026-12-16
 - mot-cle : conformite
-- https://www.linkedin.com/jobs/view/4502644680
+- https://www.linkedin.com/jobs/view/4503250205
 
-### Stage de Fin d'étude en Ingénierie Financière Quantitative
-- Ensimag Alumni - Paris - publiee 2026-12-15
+### 6 month Internship – ESFO Project Finance France – March 2027
+- MUFG - Paris - publiee 2026-12-16
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501833887
+- https://www.linkedin.com/jobs/view/4502116236
 
-### Finance & controlling intern
-- Marine Weather Intelligence (MWI) - Auray - publiee 2026-12-15
+### Finance & AI Operations - End-of-studies internship
+- Waiv, formerly Owkin Dx - Paris - publiee 2026-12-16
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501486893
+- https://www.linkedin.com/jobs/view/4502139241
 
-### Stagiaire Auditeur Financier - H/F
-- Nexia S&A - Paris - publiee 2026-12-15
+### Assistant(e) contrôle de gestion client F/H - Stage / Alternance
+- VML - Paris - publiee 2026-12-16
+- mot-cle : controle de gestion
+- https://www.linkedin.com/jobs/view/4503220509
+
+### Ingénieur Financier – Modélisation et projection d’actifs -Stage 6 mois H/F
+- Nexialog Consulting - Paris - publiee 2026-12-16
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4502692914
+- https://www.linkedin.com/jobs/view/4503204420
 
-### STAGE – Comptable Revenue et Finance opérationnelle Junior
-- Edgar Suites - Paris - publiee 2026-12-15
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4501833758
-
-### Stage - Assistant Banquier Privé
-- Société Générale - Rouen - publiee 2026-12-15
-- mot-cle : banquier
-- https://www.linkedin.com/jobs/view/4500749759
+### STAGE 6 MOIS - CONFORMITE/JURIDIQUE H/F
+- CNP Assurances - Issy-les-Moulineaux - publiee 2026-12-15
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4502765848
 
 ## Deja vues (fenetre courante)
 
-### Internship, Private Equity Performance Improvement, Paris - Start September 2027
-- Alvarez & Marsal - Paris - publiee 2026-12-15
-- mot-cle : private equity
-- https://www.linkedin.com/jobs/view/4440987718
+### Stage - Chargé de financements structurés H/F
+- Caisse d'Epargne Normandie - Bois-Guillaume - publiee 2026-12-16
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4493053008
+
+### STAGE – Contrôle de gestion Achats & Finance – F/H
+- Thales - Bordeaux - publiee 2026-12-16
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4494188687
+
+### Stage - Conseiller Banque Privée (F/H)
+- Banque Populaire Grand Ouest - Saint-Herblain - publiee 2026-12-16
+- mot-cle : banque privee
+- https://www.linkedin.com/jobs/view/4493039655
+
+### Stage - 6 mois - Analyste Impact et ESG (F/H)
+- Mirova - Paris - publiee 2026-12-16
+- mot-cle : esg
+- https://www.linkedin.com/jobs/view/4493420505
 
