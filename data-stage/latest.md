@@ -1,64 +1,129 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-17 14:59 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-18 14:53 UTC_
 
-**11 offre(s)**, dont **11 nouvelle(s)** depuis le dernier passage.
-_33 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**24 offre(s)**, dont **24 nouvelle(s)** depuis le dernier passage.
+_29 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Sustainable Finance & Strategy Internship
-- The Fashion Pact - Paris et périphérie - publiee 2026-12-17
+### Stage (6 mois) - Contrôleur de gestion - F/H - Paris
+- Groupe BPCE - Paris - publiee 2026-12-18
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4502527346
+
+### Stagiaire en financement de l’innovation - Ingénieur Informatique / Electronique F/H
+- KPMG France - Courbevoie - publiee 2026-12-18
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4502435227
+- https://www.linkedin.com/jobs/view/4503983121
 
-### Stage - 6 mois - Optimisation des contrôles dépositaire titrisation - F/H
-- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-17
-- mot-cle : titrisation
-- https://www.linkedin.com/jobs/view/4501697136
+### Contrôleur financier junior (stage ou alternance - H/F)
+- Greenweez - Saint-Jorioz - publiee 2026-12-18
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4503981025
 
-### Stage - Assistant(e) Trésorerie H/F
-- SMAC - Enveloppe du bâtiment / Etanchéité - Issy-les-Moulineaux - publiee 2026-12-17
-- mot-cle : tresorerie
-- https://www.linkedin.com/jobs/view/4503427016
+### Stage - Chargé d'activités financières et de marché H/F
+- Caisse d'Epargne Normandie - Bois-Guillaume - publiee 2026-12-18
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4502529219
 
-### Contrôle de Gestion - Stage - Lyon - H/F
-- Club Employés - Lyon - publiee 2026-12-17
+### internship 5 months finance controling
+- Sanofi - Gentilly - publiee 2026-12-18
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4503740959
+
+### Stage de Travail de Fin d’Etudes Chargé(e) d’Analyse Financière
+- Les Résidences Yvelines Essonne - Mantes-la-Jolie - publiee 2026-12-18
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4503965329
+
+### internship 1 month financial planning performance
+- Sanofi - Gentilly - publiee 2026-12-18
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4503993157
+
+### Stage - Contrôle de gestion
+- TE Connectivity - Toulouse - publiee 2026-12-18
 - mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4502363364
+- https://www.linkedin.com/jobs/view/4502523312
 
-### STAGE - Consultant.e Finances Locales
-- Espelia - Rennes - publiee 2026-12-17
+### STAGE– Assistant(e) Direction Financière Division Montres & Joaillerie (F/H) – Juillet 2027 - 6 mois
+- LVMH - Paris - publiee 2026-12-17
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4503496013
+- https://www.linkedin.com/jobs/view/4503753116
 
-### Stage Venture Capital Fellow - Biotech - Servier Ventures (H/F)
-- Servier France - Suresnes - publiee 2026-12-17
-- mot-cle : venture capital
-- https://www.linkedin.com/jobs/view/4487512412
+### Assistant controleur de gestion (Stage 6 mois)
+- Decathlon France - Lille - publiee 2026-12-17
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4502458002
 
-### STAGE - Consultant junior lusophone en financement de projets et gestion des services publics (H/F)
-- Espelia - Marseille - publiee 2026-12-17
+### Quantitative Research Intern - Roughness Models: Pricing, Skew Dynamics and Volatility Forecasting
+- Capital Fund Management (CFM) - Ville de Paris - publiee 2026-12-17
+- mot-cle : quantitative
+- https://www.linkedin.com/jobs/view/4502015232
+
+### Stage - 6 mois - Assistant Analyste Risque de Crédit (Fonds) F/H
+- Natixis Corporate & Investment Banking - Paris - publiee 2026-12-17
+- mot-cle : analyste risqu
+- https://www.linkedin.com/jobs/view/4502012870
+
+### Internship - Ethics & Compliance Internal Control
+- CMA CGM - Marseille - publiee 2026-12-17
+- mot-cle : compliance
+- https://www.linkedin.com/jobs/view/4502433734
+
+### Stage (6 mois) - Assistant Analyste Crédit - F/H - Paris
+- Groupe BPCE - Paris - publiee 2026-12-17
+- mot-cle : analyste credit
+- https://www.linkedin.com/jobs/view/4502010938
+
+### Stage Césure / Bac+5 - Contrôle de Gestion H/F
+- Colas France - Saint-Denis - publiee 2026-12-17
+- mot-cle : controle de gestion
+- https://www.linkedin.com/jobs/view/4502048081
+
+### Stage - Auditeur(trice) Conformité (H/F)
+- Bolloré - Puteaux - publiee 2026-12-17
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4502434321
+
+### Stage - Analyste Middle Office Infrastructure & Data H/F
+- CNP Assurances - Issy-les-Moulineaux - publiee 2026-12-17
+- mot-cle : middle office
+- https://www.linkedin.com/jobs/view/4503778550
+
+### Ratings and Research Support Intern - Structured Finance Group (French Speaker)
+- Moody's Corporation - Paris - publiee 2026-12-17
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4503493237
+- https://www.linkedin.com/jobs/view/4503794526
 
-### Stagiaire en asset management
-- Terre et Lac Solaire - Lyon - publiee 2026-12-17
-- mot-cle : asset management
-- https://www.linkedin.com/jobs/view/4503455518
-
-### STAGE - Analyste Comptabilité Fournisseurs H/F
-- TotalEnergies - Saint-Martin-d'Hères - publiee 2026-12-16
+### Stage - Comptable
+- NoveoCare - Chartres - publiee 2026-12-17
 - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4486430067
+- https://www.linkedin.com/jobs/view/4502026034
 
-### Finance Intern M/F
-- Marriott International - Paris-l'Hôpital - publiee 2026-12-16
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4502312029
+### STAGE ASSISTANT BANQUIER PRIVE
+- Société Générale - Lyon - publiee 2026-12-17
+- mot-cle : banquier
+- https://www.linkedin.com/jobs/view/4502028206
 
-### Stagiaire Finance H/F
-- Marriott International - Paris-l'Hôpital - publiee 2026-12-16
+### Actuaire Risk Manager (F/H) - stage
+- AXA en France - Nanterre - publiee 2026-12-17
+- mot-cle : risk manager
+- https://www.linkedin.com/jobs/view/4501697701
+
+### Stage - Analyste Middle Office Infrastructure &amp; Data H/F
+- CNP Assurances - Issy-les-Moulineaux - publiee 2026-12-17
+- mot-cle : middle office
+- https://www.linkedin.com/jobs/view/4502462217
+
+### Stage M1-M2 Finance analyste financier Junior
+- Mobilize Financial Services - Fontenay-sous-Bois - publiee 2026-12-17
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4502194793
+- https://www.linkedin.com/jobs/view/4502454252
+
+### Expert-Comptable Stagiaire H/F
+- FULFILLINK - Marseille - publiee 2026-12-17
+- mot-cle : comptab
+- https://www.linkedin.com/jobs/view/4502015191
 
