@@ -1,44 +1,22 @@
 {
-  "generatedAt": "2026-12-18T14:43:40.4299282Z",
+  "generatedAt": "2026-12-19T13:52:53.7936027Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 3,
-  "nouvelles": 3,
+  "total": 1,
+  "nouvelles": 1,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 6,
+  "reposteesEcartees": 2,
   "offres": [
     {
-      "id": "4503981025",
-      "intitule": "Contrôleur financier junior (stage ou alternance - H/F)",
-      "entreprise": "Greenweez",
-      "lieu": "Saint-Jorioz",
-      "datePubliee": "2026-12-18",
-      "duree24": false,
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4503981025",
-      "nouvelle": true
-    },
-    {
-      "id": "4502090661",
-      "intitule": "APPRENTI(E) COMPTABLE - MARSEILLE (13)",
-      "entreprise": "Sonepar France",
-      "lieu": "Marseille",
+      "id": "4502998496",
+      "intitule": "Assistant comptable F/H en alternance - Biganos",
+      "entreprise": "Cocerto",
+      "lieu": "Biganos",
       "datePubliee": "2026-12-18",
       "duree24": false,
       "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4502090661",
-      "nouvelle": true
-    },
-    {
-      "id": "4502470922",
-      "intitule": "Alternance- Assistant(e) administratif(ve) et comptable H/F",
-      "entreprise": "ENACO, First Online Business School",
-      "lieu": "Tourcoing",
-      "datePubliee": "2026-12-17",
-      "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4502470922",
+      "url": "https://www.linkedin.com/jobs/view/4502998496",
       "nouvelle": true
     }
   ]
