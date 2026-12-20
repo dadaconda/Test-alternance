@@ -1,23 +1,11 @@
 {
-  "generatedAt": "2026-12-19T13:52:53.7936027Z",
+  "generatedAt": "2026-12-20T14:06:36.9594484Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 1,
-  "nouvelles": 1,
+  "total": 0,
+  "nouvelles": 0,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 2,
-  "offres": [
-    {
-      "id": "4502998496",
-      "intitule": "Assistant comptable F/H en alternance - Biganos",
-      "entreprise": "Cocerto",
-      "lieu": "Biganos",
-      "datePubliee": "2026-12-18",
-      "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4502998496",
-      "nouvelle": true
-    }
-  ]
+  "reposteesEcartees": 0,
+  "offres": []
 }
