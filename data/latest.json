@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-20T14:06:36.9594484Z",
+  "generatedAt": "2026-12-21T17:37:51.0927904Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 2,
+  "nouvelles": 2,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 0,
-  "offres": []
+  "reposteesEcartees": 1,
+  "offres": [
+    {
+      "id": "4504566213",
+      "intitule": "ALTERNANT(E) QUALITÉ / GESTION DES RISQUES H/F",
+      "entreprise": "GROUPE SOS",
+      "lieu": "Mont-Saint-Martin",
+      "datePubliee": "2026-12-21",
+      "duree24": false,
+      "matchFinance": "gestion des risques",
+      "url": "https://www.linkedin.com/jobs/view/4504566213",
+      "nouvelle": true
+    },
+    {
+      "id": "4503627376",
+      "intitule": "ALTERNANT(E) QUALITÉ / GESTION DES RISQUES H/F",
+      "entreprise": "GROUPE SOS Santé",
+      "lieu": "Mont-Saint-Martin",
+      "datePubliee": "2026-12-20",
+      "duree24": false,
+      "matchFinance": "gestion des risques",
+      "url": "https://www.linkedin.com/jobs/view/4503627376",
+      "nouvelle": true
+    }
+  ]
 }
