@@ -1,41 +1,121 @@
 {
-  "generatedAt": "2026-12-20T14:21:09.8213445Z",
+  "generatedAt": "2026-12-21T17:49:50.8705406Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 3,
-  "nouvelles": 3,
+  "total": 11,
+  "nouvelles": 11,
   "filtreRepostes": true,
-  "reposteesEcartees": 13,
+  "reposteesEcartees": 8,
   "offres": [
     {
-      "id": "4461316018",
-      "intitule": "April 2027 - M&A Internship - Generalist team - Paris",
-      "entreprise": "Lazard",
-      "lieu": "France",
-      "datePubliee": "2026-12-20",
-      "matchFinance": "m&a",
-      "url": "https://www.linkedin.com/jobs/view/4461316018",
-      "nouvelle": true
-    },
-    {
-      "id": "4503603290",
-      "intitule": "Chef de Mission ou Expert-Comptable Stagiaire - H/F",
-      "entreprise": "Cerfrance Isère Drôme et Vaucluse",
-      "lieu": "Avignon",
-      "datePubliee": "2026-12-20",
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4503603290",
-      "nouvelle": true
-    },
-    {
-      "id": "4479335411",
-      "intitule": "STAGE - Consultant ERP Finance Sage x3 - H/F",
-      "entreprise": "Talan",
-      "lieu": "Rennes",
-      "datePubliee": "2026-12-19",
+      "id": "4504028388",
+      "intitule": "Consultant(e) stagiaire en Financement de l'Innovation - Paris F/H",
+      "entreprise": "EY",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-21",
       "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4479335411",
+      "url": "https://www.linkedin.com/jobs/view/4504028388",
+      "nouvelle": true
+    },
+    {
+      "id": "4504022356",
+      "intitule": "(H/F) Stage Finance & IA — Robotique, Paris",
+      "entreprise": "Wandercraft",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4504022356",
+      "nouvelle": true
+    },
+    {
+      "id": "4504835586",
+      "intitule": "Expert-comptable stagiaire (H/F)",
+      "entreprise": "ŌDAS CONSEIL",
+      "lieu": "Clermont-Ferrand",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4504835586",
+      "nouvelle": true
+    },
+    {
+      "id": "4504836512",
+      "intitule": "Expert-comptable stagiaire (H/F)",
+      "entreprise": "ŌDAS CONSEIL",
+      "lieu": "Toulon",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4504836512",
+      "nouvelle": true
+    },
+    {
+      "id": "4504809913",
+      "intitule": "Stage en Droit des Sociétés Compliance - Septembre 2027 - F/H",
+      "entreprise": "PwC France",
+      "lieu": "Neuilly-sur-Seine",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "compliance",
+      "url": "https://www.linkedin.com/jobs/view/4504809913",
+      "nouvelle": true
+    },
+    {
+      "id": "4504837588",
+      "intitule": "Expert-comptable stagiaire (H/F)",
+      "entreprise": "ŌDAS CONSEIL",
+      "lieu": "Nice",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4504837588",
+      "nouvelle": true
+    },
+    {
+      "id": "4504036461",
+      "intitule": "Stagiaire Comptabilité Admin.",
+      "entreprise": "Lhoist",
+      "lieu": "Marquise",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4504036461",
+      "nouvelle": true
+    },
+    {
+      "id": "4504851010",
+      "intitule": "Expert-comptable stagiaire (H/F)",
+      "entreprise": "ŌDAS CONSEIL",
+      "lieu": "Roanne",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4504851010",
+      "nouvelle": true
+    },
+    {
+      "id": "4504595046",
+      "intitule": "Stage - Reporting Extra-Financier et Développement Durable H/F",
+      "entreprise": "Air Liquide",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4504595046",
+      "nouvelle": true
+    },
+    {
+      "id": "4502893595",
+      "intitule": "Data Assessment & Governance Internship in Product Compliance Department (6 months starting from February / March 2027) - M/F",
+      "entreprise": "Lesaffre",
+      "lieu": "Marcq-en-Baroeul",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "compliance",
+      "url": "https://www.linkedin.com/jobs/view/4502893595",
+      "nouvelle": true
+    },
+    {
+      "id": "4504829953",
+      "intitule": "Expert-comptable stagiaire (H/F)",
+      "entreprise": "ŌDAS CONSEIL",
+      "lieu": "Thonon-les-Bains",
+      "datePubliee": "2026-12-21",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4504829953",
       "nouvelle": true
     }
   ]
