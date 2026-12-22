@@ -1,64 +1,71 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-21 17:49 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-22 15:45 UTC_
 
-**11 offre(s)**, dont **11 nouvelle(s)** depuis le dernier passage.
-_8 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**12 offre(s)**, dont **11 nouvelle(s)** depuis le dernier passage.
+_31 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Consultant(e) stagiaire en Financement de l'Innovation - Paris F/H
-- EY - Paris - publiee 2026-12-21
+### Stage – Juriste conformité F/H
+- VINCI Energies - Nanterre - publiee 2026-12-22
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4505182411
+
+### Chargé de Trésorerie (F/H) - stage
+- AXA en France - Nanterre - publiee 2026-12-22
+- mot-cle : tresorerie
+- https://www.linkedin.com/jobs/view/4503148056
+
+### Stage – Juriste conformité F/H
+- VINCI - Nanterre - publiee 2026-12-22
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4505132032
+
+### Stagiaire Chargé de Conformité
+- Crédit Agricole Assurances - Ville de Paris - publiee 2026-12-22
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4503183249
+
+### Contrôleur de gestion stagiaire F/H - Pôle Partenaires/Régie et Pôle arts
+- Groupe Les Echos-Le Parisien - Ville de Paris - publiee 2026-12-22
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4503500838
+
+### Expert-Comptable Stagiaire / Mémorialiste (H/F)
+- ŌDAS CONSEIL - Neuilly-sur-Seine - publiee 2026-12-22
+- mot-cle : comptab
+- https://www.linkedin.com/jobs/view/4505195180
+
+### Stagiaire chargé de conformité et de contrôle interne H/F
+- VYV Écoute & Solutions - Vertou - publiee 2026-12-22
+- mot-cle : conformite
+- https://www.linkedin.com/jobs/view/4504440468
+
+### Stage - Chargé de financement F/H
+- Immobilière 3F - Paris - publiee 2026-12-22
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4504028388
+- https://www.linkedin.com/jobs/view/4504437478
 
-### (H/F) Stage Finance & IA — Robotique, Paris
-- Wandercraft - Paris - publiee 2026-12-21
+### CONTROLEUR DE GESTION STAGIAIRE - H/F
+- POMONA - Antony - publiee 2026-12-21
+- mot-cle : controleur de gestion
+- https://www.linkedin.com/jobs/view/4504846832
+
+### Stage en contrôle de gestion – Œnotourisme et lancements produits (F/H)
+- Hennessy - Cognac - publiee 2026-12-21
+- mot-cle : controle de gestion
+- https://www.linkedin.com/jobs/view/4504089294
+
+### Stage - Contrôleur Financier H/F
+- Caisse d'Epargne Hauts de France - Lille - publiee 2026-12-21
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4504022356
+- https://www.linkedin.com/jobs/view/4503122275
 
-### Expert-comptable stagiaire (H/F)
-- ŌDAS CONSEIL - Clermont-Ferrand - publiee 2026-12-21
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4504835586
+## Deja vues (fenetre courante)
 
-### Expert-comptable stagiaire (H/F)
-- ŌDAS CONSEIL - Toulon - publiee 2026-12-21
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4504836512
-
-### Stage en Droit des Sociétés Compliance - Septembre 2027 - F/H
-- PwC France - Neuilly-sur-Seine - publiee 2026-12-21
-- mot-cle : compliance
-- https://www.linkedin.com/jobs/view/4504809913
-
-### Expert-comptable stagiaire (H/F)
-- ŌDAS CONSEIL - Nice - publiee 2026-12-21
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4504837588
-
-### Stagiaire Comptabilité Admin.
-- Lhoist - Marquise - publiee 2026-12-21
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4504036461
-
-### Expert-comptable stagiaire (H/F)
-- ŌDAS CONSEIL - Roanne - publiee 2026-12-21
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4504851010
-
-### Stage - Reporting Extra-Financier et Développement Durable H/F
-- Air Liquide - Paris - publiee 2026-12-21
-- mot-cle : financ
-- https://www.linkedin.com/jobs/view/4504595046
-
-### Data Assessment & Governance Internship in Product Compliance Department (6 months starting from February / March 2027) - M/F
-- Lesaffre - Marcq-en-Baroeul - publiee 2026-12-21
-- mot-cle : compliance
-- https://www.linkedin.com/jobs/view/4502893595
-
-### Expert-comptable stagiaire (H/F)
-- ŌDAS CONSEIL - Thonon-les-Bains - publiee 2026-12-21
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4504829953
+### July/September 2027 - Investment Banking intern - Real Estate team - Paris
+- Lazard - France - publiee 2026-12-22
+- mot-cle : investment banking
+- https://www.linkedin.com/jobs/view/4496285642
 
