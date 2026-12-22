@@ -1,33 +1,22 @@
 {
-  "generatedAt": "2026-12-21T17:37:51.0927904Z",
+  "generatedAt": "2026-12-22T15:36:09.8820937Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 2,
-  "nouvelles": 2,
+  "total": 1,
+  "nouvelles": 1,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 1,
+  "reposteesEcartees": 4,
   "offres": [
     {
-      "id": "4504566213",
-      "intitule": "ALTERNANT(E) QUALITÉ / GESTION DES RISQUES H/F",
-      "entreprise": "GROUPE SOS",
-      "lieu": "Mont-Saint-Martin",
+      "id": "4503121332",
+      "intitule": "Comptable Clients - Alternance (H/F)",
+      "entreprise": "Eiffage Immobilier",
+      "lieu": "Saint-Ouen",
       "datePubliee": "2026-12-21",
       "duree24": false,
-      "matchFinance": "gestion des risques",
-      "url": "https://www.linkedin.com/jobs/view/4504566213",
-      "nouvelle": true
-    },
-    {
-      "id": "4503627376",
-      "intitule": "ALTERNANT(E) QUALITÉ / GESTION DES RISQUES H/F",
-      "entreprise": "GROUPE SOS Santé",
-      "lieu": "Mont-Saint-Martin",
-      "datePubliee": "2026-12-20",
-      "duree24": false,
-      "matchFinance": "gestion des risques",
-      "url": "https://www.linkedin.com/jobs/view/4503627376",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4503121332",
       "nouvelle": true
     }
   ]
