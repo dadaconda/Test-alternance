@@ -1,22 +1,33 @@
 {
-  "generatedAt": "2026-12-22T15:36:09.8820937Z",
+  "generatedAt": "2026-12-23T15:33:08.9795308Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 1,
-  "nouvelles": 1,
+  "total": 2,
+  "nouvelles": 2,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 4,
+  "reposteesEcartees": 1,
   "offres": [
     {
-      "id": "4503121332",
-      "intitule": "Comptable Clients - Alternance (H/F)",
-      "entreprise": "Eiffage Immobilier",
-      "lieu": "Saint-Ouen",
-      "datePubliee": "2026-12-21",
-      "duree24": false,
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4503121332",
+      "id": "4504652816",
+      "intitule": "Conseiller clientèle patrimoniale en alternance",
+      "entreprise": "MBway",
+      "lieu": "Vannes",
+      "datePubliee": "2026-12-23",
+      "duree24": true,
+      "matchFinance": "patrimonial",
+      "url": "https://www.linkedin.com/jobs/view/4504652816",
+      "nouvelle": true
+    },
+    {
+      "id": "4505447453",
+      "intitule": "Stagiaire / Alternant(e) Contrôle de gestion et Comptabilité (H/F)",
+      "entreprise": "OKKO HOTELS",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-22",
+      "duree24": true,
+      "matchFinance": "controle de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4505447453",
       "nouvelle": true
     }
   ]
