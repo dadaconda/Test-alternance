@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-23T15:33:08.9795308Z",
+  "generatedAt": "2026-12-24T15:27:58.3680726Z",
   "source": "linkedin",
   "fenetreHeures": 24,
   "total": 2,
-  "nouvelles": 2,
+  "nouvelles": 1,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 1,
+  "reposteesEcartees": 2,
   "offres": [
     {
-      "id": "4504652816",
-      "intitule": "Conseiller clientèle patrimoniale en alternance",
-      "entreprise": "MBway",
-      "lieu": "Vannes",
+      "id": "4505986812",
+      "intitule": "Conseiller Patrimonial affinité en Alternance (12 ou 24 mois Paris/IDF)",
+      "entreprise": "Galileo Global Education",
+      "lieu": "Paris",
       "datePubliee": "2026-12-23",
       "duree24": true,
       "matchFinance": "patrimonial",
-      "url": "https://www.linkedin.com/jobs/view/4504652816",
+      "url": "https://www.linkedin.com/jobs/view/4505986812",
       "nouvelle": true
     },
     {
-      "id": "4505447453",
-      "intitule": "Stagiaire / Alternant(e) Contrôle de gestion et Comptabilité (H/F)",
-      "entreprise": "OKKO HOTELS",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-22",
-      "duree24": true,
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4505447453",
-      "nouvelle": true
+      "id": "4497037739",
+      "intitule": "Apprenti(e) Contrôleur de Gestion",
+      "entreprise": "Valeo",
+      "lieu": "Bobigny",
+      "datePubliee": "2026-12-23",
+      "duree24": false,
+      "matchFinance": "controleur de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4497037739",
+      "nouvelle": false
     }
   ]
 }
