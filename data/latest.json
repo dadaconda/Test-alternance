@@ -1,34 +1,11 @@
 {
-  "generatedAt": "2026-12-24T15:27:58.3680726Z",
+  "generatedAt": "2026-12-25T15:29:39.3173518Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 2,
-  "nouvelles": 1,
+  "total": 0,
+  "nouvelles": 0,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 2,
-  "offres": [
-    {
-      "id": "4505986812",
-      "intitule": "Conseiller Patrimonial affinité en Alternance (12 ou 24 mois Paris/IDF)",
-      "entreprise": "Galileo Global Education",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-23",
-      "duree24": true,
-      "matchFinance": "patrimonial",
-      "url": "https://www.linkedin.com/jobs/view/4505986812",
-      "nouvelle": true
-    },
-    {
-      "id": "4497037739",
-      "intitule": "Apprenti(e) Contrôleur de Gestion",
-      "entreprise": "Valeo",
-      "lieu": "Bobigny",
-      "datePubliee": "2026-12-23",
-      "duree24": false,
-      "matchFinance": "controleur de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4497037739",
-      "nouvelle": false
-    }
-  ]
+  "reposteesEcartees": 1,
+  "offres": []
 }
