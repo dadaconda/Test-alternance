@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-25T15:29:39.3173518Z",
+  "generatedAt": "2026-12-26T14:42:44.5285077Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 1,
+  "nouvelles": 1,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 1,
-  "offres": []
+  "reposteesEcartees": 4,
+  "offres": [
+    {
+      "id": "4496126808",
+      "intitule": "Formateur en comptabilité et gestion (F/H) en alternance",
+      "entreprise": "Studi",
+      "lieu": "Montpellier",
+      "datePubliee": "2026-12-26",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4496126808",
+      "nouvelle": true
+    }
+  ]
 }
