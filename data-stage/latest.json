@@ -1,101 +1,41 @@
 {
-  "generatedAt": "2026-12-25T15:37:58.1717608Z",
+  "generatedAt": "2026-12-26T14:50:39.1797704Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 9,
-  "nouvelles": 9,
+  "total": 3,
+  "nouvelles": 3,
   "filtreRepostes": true,
-  "reposteesEcartees": 22,
+  "reposteesEcartees": 21,
   "offres": [
     {
-      "id": "4490306836",
-      "intitule": "Stagiaire Ingénieur Auditeur Financier - Septembre 2027 - F/H",
+      "id": "4490314513",
+      "intitule": "Stagiaire de fin d’études - Auditeur Financier - Septembre 2027 - F/H",
       "entreprise": "PwC France",
       "lieu": "Lyon",
-      "datePubliee": "2026-12-25",
+      "datePubliee": "2026-12-26",
       "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4490306836",
+      "url": "https://www.linkedin.com/jobs/view/4490314513",
       "nouvelle": true
     },
     {
-      "id": "4280227130",
-      "intitule": "Stage | Consultant(e) en transformation digitale - Banque Finance et Assurance H/F",
-      "entreprise": "mc2i",
+      "id": "4504277755",
+      "intitule": "STAGE - Chargé de contrôle conformité H/F",
+      "entreprise": "L'Usine Nouvelle",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-26",
+      "matchFinance": "conformite",
+      "url": "https://www.linkedin.com/jobs/view/4504277755",
+      "nouvelle": true
+    },
+    {
+      "id": "4505276057",
+      "intitule": "Stage - Assistant(e) comptable et administratif (H/F)",
+      "entreprise": "Warner Music France",
       "lieu": "Paris",
       "datePubliee": "2026-12-25",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4280227130",
-      "nouvelle": true
-    },
-    {
-      "id": "4506357013",
-      "intitule": "Stage international - M&A Origination - Deal Execution",
-      "entreprise": "Hetmos",
-      "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-25",
-      "matchFinance": "m&a",
-      "url": "https://www.linkedin.com/jobs/view/4506357013",
-      "nouvelle": true
-    },
-    {
-      "id": "4504261801",
-      "intitule": "🌍 International Internship - M&A Origination = Deal Execution",
-      "entreprise": "Hetbuy",
-      "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-25",
-      "matchFinance": "m&a",
-      "url": "https://www.linkedin.com/jobs/view/4504261801",
-      "nouvelle": true
-    },
-    {
-      "id": "4506300446",
-      "intitule": "Junior Business Analyst Finance - Stage",
-      "entreprise": "Capgemini",
-      "lieu": "Lille",
-      "datePubliee": "2026-12-24",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4506300446",
-      "nouvelle": true
-    },
-    {
-      "id": "4506190402",
-      "intitule": "Stage - Ingénieur Full Stack - Services Financiers - Nantes",
-      "entreprise": "EngRadar",
-      "lieu": "Nantes",
-      "datePubliee": "2026-12-24",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4506190402",
-      "nouvelle": true
-    },
-    {
-      "id": "4506315388",
-      "intitule": "Quantitative Researcher Intern",
-      "entreprise": "Point72",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-24",
-      "matchFinance": "quantitative",
-      "url": "https://www.linkedin.com/jobs/view/4506315388",
-      "nouvelle": true
-    },
-    {
-      "id": "4506197319",
-      "intitule": "Stage Actuariat H/F",
-      "entreprise": "Action Logement",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-24",
-      "matchFinance": "actuar",
-      "url": "https://www.linkedin.com/jobs/view/4506197319",
-      "nouvelle": true
-    },
-    {
-      "id": "4506184753",
-      "intitule": "Stage – Contrôleur de Gestion H/F",
-      "entreprise": "PMU",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-24",
-      "matchFinance": "controleur de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4506184753",
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4505276057",
       "nouvelle": true
     }
   ]
