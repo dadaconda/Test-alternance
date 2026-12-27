@@ -1,41 +1,71 @@
 {
-  "generatedAt": "2026-12-26T14:50:39.1797704Z",
+  "generatedAt": "2026-12-27T15:15:20.8205832Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 3,
-  "nouvelles": 3,
+  "total": 6,
+  "nouvelles": 6,
   "filtreRepostes": true,
-  "reposteesEcartees": 21,
+  "reposteesEcartees": 14,
   "offres": [
     {
-      "id": "4490314513",
-      "intitule": "Stagiaire de fin d’études - Auditeur Financier - Septembre 2027 - F/H",
-      "entreprise": "PwC France",
-      "lieu": "Lyon",
+      "id": "4506650042",
+      "intitule": "Stage Bras droit du Dirigeant d'un cabinet M&A",
+      "entreprise": "PME Partner",
+      "lieu": "Bordeaux",
+      "datePubliee": "2026-12-27",
+      "matchFinance": "m&a",
+      "url": "https://www.linkedin.com/jobs/view/4506650042",
+      "nouvelle": true
+    },
+    {
+      "id": "4474176941",
+      "intitule": "Stage - Chargé(e) de conformité en Protection de la Clientèle H/F",
+      "entreprise": "Crédit Agricole",
+      "lieu": "Montrouge",
+      "datePubliee": "2026-12-27",
+      "matchFinance": "conformite",
+      "url": "https://www.linkedin.com/jobs/view/4474176941",
+      "nouvelle": true
+    },
+    {
+      "id": "4474172989",
+      "intitule": "Stage - Chef de projet (Conformité)H/F",
+      "entreprise": "Crédit Agricole",
+      "lieu": "Montrouge",
+      "datePubliee": "2026-12-27",
+      "matchFinance": "conformite",
+      "url": "https://www.linkedin.com/jobs/view/4474172989",
+      "nouvelle": true
+    },
+    {
+      "id": "4488982557",
+      "intitule": "STAGE - Structuration et transformation du métier PCB LAYOUT F/H",
+      "entreprise": "KNDS France",
+      "lieu": "Toulouse",
+      "datePubliee": "2026-12-26",
+      "matchFinance": "structuration",
+      "url": "https://www.linkedin.com/jobs/view/4488982557",
+      "nouvelle": true
+    },
+    {
+      "id": "4489574107",
+      "intitule": "Stage - RSE - ESG Communication (F/H)",
+      "entreprise": "La Française",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-26",
+      "matchFinance": "esg",
+      "url": "https://www.linkedin.com/jobs/view/4489574107",
+      "nouvelle": true
+    },
+    {
+      "id": "4455783169",
+      "intitule": "Stage Administratif dans le domaine de la finance H/F",
+      "entreprise": "Valeo",
+      "lieu": "Châtellerault",
       "datePubliee": "2026-12-26",
       "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4490314513",
-      "nouvelle": true
-    },
-    {
-      "id": "4504277755",
-      "intitule": "STAGE - Chargé de contrôle conformité H/F",
-      "entreprise": "L'Usine Nouvelle",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-26",
-      "matchFinance": "conformite",
-      "url": "https://www.linkedin.com/jobs/view/4504277755",
-      "nouvelle": true
-    },
-    {
-      "id": "4505276057",
-      "intitule": "Stage - Assistant(e) comptable et administratif (H/F)",
-      "entreprise": "Warner Music France",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-25",
-      "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4505276057",
+      "url": "https://www.linkedin.com/jobs/view/4455783169",
       "nouvelle": true
     }
   ]
