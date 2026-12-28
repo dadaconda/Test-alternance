@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-27T15:06:49.2136790Z",
+  "generatedAt": "2026-12-28T18:38:51.9906326Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 2,
+  "nouvelles": 2,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 2,
-  "offres": []
+  "reposteesEcartees": 3,
+  "offres": [
+    {
+      "id": "4505028359",
+      "intitule": "Comptable H/F – Alternance",
+      "entreprise": "FONDATION LEOPOLD BELLAN",
+      "lieu": "Évry",
+      "datePubliee": "2026-12-28",
+      "duree24": false,
+      "matchFinance": "comptab",
+      "url": "https://www.linkedin.com/jobs/view/4505028359",
+      "nouvelle": true
+    },
+    {
+      "id": "4505021514",
+      "intitule": "Junior Financial Controller - Apprenticeship",
+      "entreprise": "Viridien",
+      "lieu": "Massy",
+      "datePubliee": "2026-12-28",
+      "duree24": false,
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4505021514",
+      "nouvelle": true
+    }
+  ]
 }
