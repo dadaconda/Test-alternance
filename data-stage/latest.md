@@ -1,54 +1,49 @@
 # Offres de stage - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-28 18:53 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-29 16:25 UTC_
 
-**9 offre(s)**, dont **9 nouvelle(s)** depuis le dernier passage.
-_23 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**8 offre(s)**, dont **8 nouvelle(s)** depuis le dernier passage.
+_21 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Stage - Assistant(e) Contrôle de Gestion (F/H/X)
-- SEPHORA - Neuilly-sur-Seine - publiee 2026-12-28
-- mot-cle : controle de gestion
-- https://www.linkedin.com/jobs/view/4506692074
-
-### Stagiaire Comptabilité (H/F)
-- Keen - Paris - publiee 2026-12-28
-- mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4505802710
-
-### Internship - Private Equity (H/F) - July 2027
-- Tikehau Capital - Paris - publiee 2026-12-28
-- mot-cle : private equity
-- https://www.linkedin.com/jobs/view/4506847465
-
-### Stage - Assistant Gestion Financière F/H
-- Christian Dior Couture - Paris - publiee 2026-12-28
+### Stage Bras Droit CFO - Finance & IA
+- Climb - Ville de Paris - publiee 2026-12-29
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4506672749
+- https://www.linkedin.com/jobs/view/4505853531
 
-### Stage - Analyste Crédits Engagements Corporate H/F
-- Crédit Agricole Centre-est - Champagne - publiee 2026-12-28
-- mot-cle : analyste credit
-- https://www.linkedin.com/jobs/view/4505571540
+### International Internship / M&A Origination / Deal Execution
+- Hetmos - Paris et périphérie - publiee 2026-12-29
+- mot-cle : m&a
+- https://www.linkedin.com/jobs/view/4507060382
 
-### Internship - Private Equity (H/F) - September 2027
-- Tikehau Capital - Paris - publiee 2026-12-28
-- mot-cle : private equity
-- https://www.linkedin.com/jobs/view/4506857010
-
-### Stage - Service Recouvrement Contentieux
-- Crédit Agricole Charente-Maritime Deux-Sèvres - Lagord - publiee 2026-12-28
-- mot-cle : recouvrement
-- https://www.linkedin.com/jobs/view/4506840455
-
-### Group Financial Reporting (FP&A) H/F - Internship 6 month
-- Viridien - Massy - publiee 2026-12-28
+### Stage - Assistant administratif et financier (H/F)
+- International Committee of the Red Cross - ICRC - Paris - publiee 2026-12-29
 - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4505014825
+- https://www.linkedin.com/jobs/view/4505054935
 
-### Stage – Comptabilité Générale et Fournisseurs (H/F)
-- EasyVista - Noisy-le-Grand - publiee 2026-12-28
+### Stage - Chargé(e) de Middle Office Vie du Client & PCE
+- BforBank - Paris et périphérie - publiee 2026-12-29
+- mot-cle : middle office
+- https://www.linkedin.com/jobs/view/4507053636
+
+### Comptable Fournisseur H/F (Stage)
+- TCL Electronics Europe - Issy-les-Moulineaux - publiee 2026-12-29
 - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4506698570
+- https://www.linkedin.com/jobs/view/4505883533
+
+### Expert comptable stagiaire - mémorialiste - diplomé H/F
+- Comptalents - Paris - publiee 2026-12-29
+- mot-cle : comptab
+- https://www.linkedin.com/jobs/view/4499862007
+
+### Stagiaire Ingénieur Audit financier F/H
+- KPMG France - Courbevoie - publiee 2026-12-28
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4506857970
+
+### Auditeur financier stagiaire (H/F)
+- KPMG France - Courbevoie - publiee 2026-12-28
+- mot-cle : financ
+- https://www.linkedin.com/jobs/view/4506865745
 
