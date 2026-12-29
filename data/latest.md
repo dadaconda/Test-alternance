@@ -1,19 +1,24 @@
 # Offres d'alternance - Finance / Risques / Analyse (LinkedIn)
 
-_Fenetre : 24 h glissantes - genere le 2026-12-28 18:38 UTC_
+_Fenetre : 24 h glissantes - genere le 2026-12-29 16:14 UTC_
 
-**2 offre(s)**, dont **2 nouvelle(s)** depuis le dernier passage.
-_3 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
+**3 offre(s)**, dont **3 nouvelle(s)** depuis le dernier passage.
+_4 annonce(s) republiee(s) (deja vue(s) sous un autre ID) ecartee(s)._
 
 ## Nouvelles offres
 
-### Comptable H/F – Alternance
-- FONDATION LEOPOLD BELLAN - Évry - publiee 2026-12-28
+### ALTERNANCE - COMPTABILITE CLIENTELE
+- Alloga - Marseille - publiee 2026-12-29
 - duree a verifier - mot-cle : comptab
-- https://www.linkedin.com/jobs/view/4505028359
+- https://www.linkedin.com/jobs/view/4505073716
 
-### Junior Financial Controller - Apprenticeship
-- Viridien - Massy - publiee 2026-12-28
-- duree a verifier - mot-cle : financ
-- https://www.linkedin.com/jobs/view/4505021514
+### ALTERNANCE MASTERE Gestion de Patrimoine - Conseiller Gestionnaire de Portefeuille H/F
+- Crédit Agricole Toulouse 31 - Toulouse - publiee 2026-12-29
+- 24 mois OK - mot-cle : gestion de patrimoine
+- https://www.linkedin.com/jobs/view/4505883060
+
+### Auditeur financier alternant (F/H)
+- KPMG France - Courbevoie - publiee 2026-12-28
+- 24 mois OK - mot-cle : financ
+- https://www.linkedin.com/jobs/view/4506868484
 
