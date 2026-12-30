@@ -1,44 +1,33 @@
 {
-  "generatedAt": "2026-12-29T16:14:58.8662748Z",
+  "generatedAt": "2026-12-30T15:53:35.5954200Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 3,
-  "nouvelles": 3,
+  "total": 2,
+  "nouvelles": 2,
   "strict24mois": false,
   "filtreRepostes": true,
   "reposteesEcartees": 4,
   "offres": [
     {
-      "id": "4505073716",
-      "intitule": "ALTERNANCE - COMPTABILITE CLIENTELE",
-      "entreprise": "Alloga",
-      "lieu": "Marseille",
+      "id": "4505379489",
+      "intitule": "Alternant Contrôle de Gestion Opérations Groupe H/F",
+      "entreprise": "SODIAAL",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-30",
+      "duree24": false,
+      "matchFinance": "controle de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4505379489",
+      "nouvelle": true
+    },
+    {
+      "id": "4505094951",
+      "intitule": "Alternance – Assistant(e) comptable – Débutant accepté (H/F)",
+      "entreprise": "H3 Campus",
+      "lieu": "Montpellier",
       "datePubliee": "2026-12-29",
       "duree24": false,
       "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4505073716",
-      "nouvelle": true
-    },
-    {
-      "id": "4505883060",
-      "intitule": "ALTERNANCE MASTERE Gestion de Patrimoine - Conseiller Gestionnaire de Portefeuille H/F",
-      "entreprise": "Crédit Agricole Toulouse 31",
-      "lieu": "Toulouse",
-      "datePubliee": "2026-12-29",
-      "duree24": true,
-      "matchFinance": "gestion de patrimoine",
-      "url": "https://www.linkedin.com/jobs/view/4505883060",
-      "nouvelle": true
-    },
-    {
-      "id": "4506868484",
-      "intitule": "Auditeur financier alternant (F/H)",
-      "entreprise": "KPMG France",
-      "lieu": "Courbevoie",
-      "datePubliee": "2026-12-28",
-      "duree24": true,
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4506868484",
+      "url": "https://www.linkedin.com/jobs/view/4505094951",
       "nouvelle": true
     }
   ]
