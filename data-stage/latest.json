@@ -1,151 +1,61 @@
 {
-  "generatedAt": "2026-12-30T15:58:01.6514217Z",
+  "generatedAt": "2026-12-31T16:16:52.7143265Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 14,
-  "nouvelles": 14,
+  "total": 5,
+  "nouvelles": 5,
   "filtreRepostes": true,
-  "reposteesEcartees": 12,
+  "reposteesEcartees": 14,
   "offres": [
     {
-      "id": "4507322339",
-      "intitule": "Stage - Assistant Reporting Financier & Consolidation - Juillet 2027",
-      "entreprise": "Guerlain",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4507322339",
-      "nouvelle": true
-    },
-    {
-      "id": "4500074332",
-      "intitule": "STAGE FINANCE H/F",
-      "entreprise": "Sabena technics",
-      "lieu": "Orly",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "financ",
-      "url": "https://www.linkedin.com/jobs/view/4500074332",
-      "nouvelle": true
-    },
-    {
-      "id": "4507312835",
-      "intitule": "Stage - Assistant Contrôle de Gestion Europe - Juillet 2027",
-      "entreprise": "Guerlain",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4507312835",
-      "nouvelle": true
-    },
-    {
-      "id": "4507319396",
-      "intitule": "Stage - Assistant Contrôle de Gestion Travel Retail Worldwide - Juillet 2027",
-      "entreprise": "Guerlain",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4507319396",
-      "nouvelle": true
-    },
-    {
-      "id": "4505374325",
-      "intitule": "Stage Assistant en Banque privée",
-      "entreprise": "Société Générale",
-      "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "banque privee",
-      "url": "https://www.linkedin.com/jobs/view/4505374325",
-      "nouvelle": true
-    },
-    {
-      "id": "4505389123",
-      "intitule": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
-      "entreprise": "Keyrock",
-      "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "quant",
-      "url": "https://www.linkedin.com/jobs/view/4505389123",
-      "nouvelle": true
-    },
-    {
-      "id": "4505372804",
-      "intitule": "DeFi Quant Research Intern (Digital Assets Market Making)",
-      "entreprise": "Keyrock",
-      "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "quant",
-      "url": "https://www.linkedin.com/jobs/view/4505372804",
-      "nouvelle": true
-    },
-    {
-      "id": "4507379376",
-      "intitule": "Stage ESG H/F",
-      "entreprise": "Hôtel Plaza Athénée Paris",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "esg",
-      "url": "https://www.linkedin.com/jobs/view/4507379376",
-      "nouvelle": true
-    },
-    {
-      "id": "4505389108",
-      "intitule": "Innovation Quant Developer Intern (DeFi/Corporate Development)",
-      "entreprise": "Keyrock",
-      "lieu": "Ville de Paris",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "quant",
-      "url": "https://www.linkedin.com/jobs/view/4505389108",
-      "nouvelle": true
-    },
-    {
-      "id": "4499866001",
-      "intitule": "Stagiaire - Chef(fe) de projet Transformation Comptable – ARGEDIS",
-      "entreprise": "TotalEnergies",
-      "lieu": "Rueil-Malmaison",
-      "datePubliee": "2026-12-29",
+      "id": "4507803888",
+      "intitule": "Comptable Stage F/H",
+      "entreprise": "Goûters Magiques",
+      "lieu": "Bignan",
+      "datePubliee": "2026-12-31",
       "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4499866001",
+      "url": "https://www.linkedin.com/jobs/view/4507803888",
       "nouvelle": true
     },
     {
-      "id": "4507077208",
-      "intitule": "Stage en Audit Interne - 6 mois",
-      "entreprise": "ATMB - Autoroutes et Tunnel du Mont Blanc",
-      "lieu": "Bonneville",
-      "datePubliee": "2026-12-29",
-      "matchFinance": "audit interne",
-      "url": "https://www.linkedin.com/jobs/view/4507077208",
-      "nouvelle": true
-    },
-    {
-      "id": "4507080311",
-      "intitule": "STAGE - ASSISTANT.E CONTRÔLE DE GESTION RETAIL (F/H/X) - JUILLET 2027",
-      "entreprise": "Celine",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-29",
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4507080311",
-      "nouvelle": true
-    },
-    {
-      "id": "4507075435",
-      "intitule": "STAGE - ASSISTANT.E CONTRÔLE DE GESTION RETAIL EME (F/H/X) - JUILLET 2027",
-      "entreprise": "Celine",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-29",
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4507075435",
-      "nouvelle": true
-    },
-    {
-      "id": "4506262215",
-      "intitule": "Stagiaire Contrôleur de gestion - H/F",
-      "entreprise": "SARIA France",
-      "lieu": "Clichy",
-      "datePubliee": "2026-12-29",
+      "id": "4507819021",
+      "intitule": "Contrôleur de gestion stage F/H",
+      "entreprise": "Goûters Magiques",
+      "lieu": "Bignan",
+      "datePubliee": "2026-12-31",
       "matchFinance": "controleur de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4506262215",
+      "url": "https://www.linkedin.com/jobs/view/4507819021",
+      "nouvelle": true
+    },
+    {
+      "id": "4507577646",
+      "intitule": "Middle Office Titres H/F - Stage (6 mois)",
+      "entreprise": "Arkéa ProCapital Services",
+      "lieu": "Courbevoie",
+      "datePubliee": "2026-12-31",
+      "matchFinance": "middle office",
+      "url": "https://www.linkedin.com/jobs/view/4507577646",
+      "nouvelle": true
+    },
+    {
+      "id": "4506713015",
+      "intitule": "Stage ESG H/F",
+      "entreprise": "Keen",
+      "lieu": "Paris",
+      "datePubliee": "2026-12-31",
+      "matchFinance": "esg",
+      "url": "https://www.linkedin.com/jobs/view/4506713015",
+      "nouvelle": true
+    },
+    {
+      "id": "4506570416",
+      "intitule": "Stage - Contrôle de gestion (H/F)",
+      "entreprise": "CMA CGM",
+      "lieu": "Marseille",
+      "datePubliee": "2026-12-30",
+      "matchFinance": "controle de gestion",
+      "url": "https://www.linkedin.com/jobs/view/4506570416",
       "nouvelle": true
     }
   ]
