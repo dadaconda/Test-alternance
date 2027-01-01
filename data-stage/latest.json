@@ -1,61 +1,31 @@
 {
-  "generatedAt": "2026-12-31T16:16:52.7143265Z",
+  "generatedAt": "2027-01-01T16:33:26.2097202Z",
   "source": "linkedin",
   "type": "stage",
   "fenetreHeures": 24,
-  "total": 5,
-  "nouvelles": 5,
+  "total": 2,
+  "nouvelles": 2,
   "filtreRepostes": true,
-  "reposteesEcartees": 14,
+  "reposteesEcartees": 24,
   "offres": [
     {
-      "id": "4507803888",
-      "intitule": "Comptable Stage F/H",
-      "entreprise": "Goûters Magiques",
-      "lieu": "Bignan",
+      "id": "4500119894",
+      "intitule": "Stagiaire école (F/H) - Opérateur Middle Office Emetteurs – activité OPC",
+      "entreprise": "CIC",
+      "lieu": "Paris",
+      "datePubliee": "2027-01-01",
+      "matchFinance": "middle office",
+      "url": "https://www.linkedin.com/jobs/view/4500119894",
+      "nouvelle": true
+    },
+    {
+      "id": "4507850396",
+      "intitule": "Expert-comptable stagiaire (H/F)",
+      "entreprise": "ŌDAS CONSEIL",
+      "lieu": "Chambéry",
       "datePubliee": "2026-12-31",
       "matchFinance": "comptab",
-      "url": "https://www.linkedin.com/jobs/view/4507803888",
-      "nouvelle": true
-    },
-    {
-      "id": "4507819021",
-      "intitule": "Contrôleur de gestion stage F/H",
-      "entreprise": "Goûters Magiques",
-      "lieu": "Bignan",
-      "datePubliee": "2026-12-31",
-      "matchFinance": "controleur de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4507819021",
-      "nouvelle": true
-    },
-    {
-      "id": "4507577646",
-      "intitule": "Middle Office Titres H/F - Stage (6 mois)",
-      "entreprise": "Arkéa ProCapital Services",
-      "lieu": "Courbevoie",
-      "datePubliee": "2026-12-31",
-      "matchFinance": "middle office",
-      "url": "https://www.linkedin.com/jobs/view/4507577646",
-      "nouvelle": true
-    },
-    {
-      "id": "4506713015",
-      "intitule": "Stage ESG H/F",
-      "entreprise": "Keen",
-      "lieu": "Paris",
-      "datePubliee": "2026-12-31",
-      "matchFinance": "esg",
-      "url": "https://www.linkedin.com/jobs/view/4506713015",
-      "nouvelle": true
-    },
-    {
-      "id": "4506570416",
-      "intitule": "Stage - Contrôle de gestion (H/F)",
-      "entreprise": "CMA CGM",
-      "lieu": "Marseille",
-      "datePubliee": "2026-12-30",
-      "matchFinance": "controle de gestion",
-      "url": "https://www.linkedin.com/jobs/view/4506570416",
+      "url": "https://www.linkedin.com/jobs/view/4507850396",
       "nouvelle": true
     }
   ]
