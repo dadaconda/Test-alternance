@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-31T16:00:50.5214052Z",
+  "generatedAt": "2027-01-01T16:24:28.0343955Z",
   "source": "linkedin",
   "fenetreHeures": 24,
-  "total": 0,
-  "nouvelles": 0,
+  "total": 2,
+  "nouvelles": 2,
   "strict24mois": false,
   "filtreRepostes": true,
-  "reposteesEcartees": 2,
-  "offres": []
+  "reposteesEcartees": 4,
+  "offres": [
+    {
+      "id": "4507841965",
+      "intitule": "Alternant Cybersécurité, Gestion des Risques et Sécurité Opérationnelle H/F",
+      "entreprise": "Snef",
+      "lieu": "Marseille",
+      "datePubliee": "2027-01-01",
+      "duree24": false,
+      "matchFinance": "gestion des risques",
+      "url": "https://www.linkedin.com/jobs/view/4507841965",
+      "nouvelle": true
+    },
+    {
+      "id": "4506002544",
+      "intitule": "Business Finance Partner Apprenticeship",
+      "entreprise": "Novo Nordisk",
+      "lieu": "Paris",
+      "datePubliee": "2027-01-01",
+      "duree24": false,
+      "matchFinance": "financ",
+      "url": "https://www.linkedin.com/jobs/view/4506002544",
+      "nouvelle": true
+    }
+  ]
 }
